@@ -1,0 +1,153 @@
+{
+  "car_id": "oreca_07_wec",
+  "version": "0.2",
+  "notes": [
+    "Regras iniciais, a testar no jogo. Cada mudança traz o motivo em 'why'.",
+    "'param' aceita várias seções separadas por | (ex.: FRONTLEFT|FRONTRIGHT.CompoundSetting)."
+  ],
+  "conditions": {
+    "dry": {
+      "name": "Dry",
+      "label": "Seco",
+      "changes": [],
+      "seed": "dry"
+    },
+    "wet": {
+      "name": "Wet",
+      "label": "Chuva",
+      "changes": [
+        {
+          "param": "FRONTLEFT|FRONTRIGHT|REARLEFT|REARRIGHT.CompoundSetting",
+          "value": 1,
+          "why": "pneu de chuva nos quatro cantos"
+        },
+        {
+          "param": "CONTROLS.TractionControlMapSetting",
+          "value": 5,
+          "why": "piso molhado: TC mais atuante"
+        },
+        {
+          "param": "CONTROLS.TCPowerCutMapSetting",
+          "value": 5,
+          "why": "piso molhado: corte de potência mais atuante"
+        },
+        {
+          "param": "CONTROLS.TCSlipAngleMapSetting",
+          "value": 5,
+          "why": "ângulo de deslizamento do TC acompanha o mapa"
+        },
+        {
+          "param": "CONTROLS.BrakePressureSetting",
+          "value": 56,
+          "why": "menos pressão de freio (80%) para evitar travar"
+        },
+        {
+          "param": "BODYAERO.BrakeDuctSetting",
+          "value": 3,
+          "why": "dutos dianteiros mais fechados: na chuva o freio esfria demais"
+        },
+        {
+          "param": "BODYAERO.BrakeDuctRearSetting",
+          "value": 3,
+          "why": "dutos traseiros mais fechados pelo mesmo motivo"
+        },
+        {
+          "param": "DRIVELINE.DiffPowerSetting",
+          "value": 4,
+          "why": "diferencial na referência de chuva do Oreca ELMS (índice visto só no ELMS)"
+        },
+        {
+          "param": "DRIVELINE.DiffCoastSetting",
+          "value": 4,
+          "why": "idem, em desaceleração"
+        },
+        {
+          "param": "DRIVELINE.DiffPreloadSetting",
+          "value": 32,
+          "why": "pré-carga da referência de chuva do ELMS (160 Nm)"
+        },
+        {
+          "param": "FRONTLEFT|FRONTRIGHT.RideHeightSetting",
+          "value": 11,
+          "why": "mais altura na frente para dar folga ao solo no molhado"
+        },
+        {
+          "param": "REARLEFT|REARRIGHT.RideHeightSetting",
+          "value": 21,
+          "why": "mais altura atrás pelo mesmo motivo"
+        },
+        {
+          "param": "FRONTLEFT|FRONTRIGHT.SlowBumpSetting",
+          "value": 3,
+          "why": "amortecedor dianteiro mais macio nas baixas velocidades"
+        },
+        {
+          "param": "FRONTLEFT|FRONTRIGHT.FastBumpSetting",
+          "value": 5,
+          "why": "ajuste intermediário entre o seco e a referência de chuva"
+        },
+        {
+          "param": "REARLEFT|REARRIGHT.SlowBumpSetting",
+          "value": 2,
+          "why": "amortecedor traseiro mais macio nas baixas velocidades"
+        },
+        {
+          "param": "REARLEFT|REARRIGHT.SlowReboundSetting",
+          "value": 5,
+          "why": "retorno traseiro intermediário para manter tração"
+        }
+      ],
+      "seed": "dry",
+      "note": "Sem setup de chuva de referência: parte do seco e aplica as regras de chuva abaixo."
+    }
+  },
+  "tracks": {
+    "lemans": {
+      "name": "LeMans",
+      "label": "Le Mans",
+      "changes": [
+        {
+          "param": "DRIVELINE.RatioSetSetting",
+          "value": 2,
+          "why": "conjunto 'Le Mans' para a Mulsanne (índice visto no ELMS; conferir no WEC)"
+        },
+        {
+          "param": "DRIVELINE.Gear3Setting",
+          "value": 1,
+          "why": "relação do conjunto Le Mans (índice visto no ELMS)"
+        },
+        {
+          "param": "DRIVELINE.Gear4Setting",
+          "value": 2,
+          "why": "relação do conjunto Le Mans (índice visto no ELMS)"
+        },
+        {
+          "param": "DRIVELINE.Gear5Setting",
+          "value": 2,
+          "why": "relação do conjunto Le Mans (índice visto no ELMS)"
+        },
+        {
+          "param": "DRIVELINE.Gear6Setting",
+          "value": 2,
+          "why": "relação do conjunto Le Mans (índice visto no ELMS)"
+        }
+      ]
+    }
+  },
+  "sessions": {
+    "race": {
+      "name": "Race",
+      "changes": []
+    },
+    "quali": {
+      "name": "Quali",
+      "changes": [
+        {
+          "param": "GENERAL.FuelSetting",
+          "value": 7,
+          "why": "tanque curto para a volta lançada (12 L; índice visto num setup de qualy do WEC)"
+        }
+      ]
+    }
+  }
+}

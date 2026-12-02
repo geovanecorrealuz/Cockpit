@@ -1,0 +1,60 @@
+{
+  "notes": [
+    "Regras iniciais, a testar no jogo. Cada mudança traz o motivo em 'why'.",
+    "Pista sem regra própria em 'tracks': o setup parte da semente sem ajuste de asa/marchas/alturas."
+  ],
+  "conditions": {
+    "dry": {
+      "name": "Dry",
+      "label": "Seco",
+      "seed": "dry",
+      "changes": []
+    }
+  },
+  "tracks": {},
+  "sessions": {
+    "race": {
+      "name": "Race",
+      "changes": []
+    },
+    "quali": {
+      "name": "Quali",
+      "changes": [
+        {
+          "param": "GENERAL.FuelSetting",
+          "value": 15,
+          "why": "tanque curto para a volta lançada (0.16). Índice INFERIDO pelo padrão índice = % - 1 deste carro (0.90 = índice 89); conferir no jogo"
+        }
+      ]
+    }
+  },
+  "semantics": {
+    "FrontAntiSwaySetting": {
+      "increase": "stiffer",
+      "confidence": "label",
+      "evidence": "rótulo 'P1 (soft)' no índice 1 da traseira; a dianteira usa a mesma escala (P2 no índice 2)"
+    },
+    "RearAntiSwaySetting": {
+      "increase": "stiffer",
+      "confidence": "label",
+      "evidence": "rótulo 'P1 (soft)' no índice 1"
+    },
+    "SpringSetting": {
+      "increase": "stiffer",
+      "confidence": "label",
+      "evidence": "rótulo '1 (soft)' no índice 0 e '8' no índice 7"
+    },
+    "CamberSetting": {
+      "increase": null,
+      "confidence": "unknown",
+      "evidence": "dianteira índice 24 e traseira índice 22 mostram os dois -2,2 graus: o índice não é comparável entre eixos"
+    },
+    "FastBumpSetting": {
+      "increase": "stiffer",
+      "confidence": "label",
+      "evidence": "rótulo numérico igual ao índice"
+    }
+  },
+  "car_id": "ferrari_296_lmgt3_elms",
+  "version": "0.2"
+}

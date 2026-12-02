@@ -1,0 +1,71 @@
+{
+  "notes": [
+    "Regras iniciais, a testar no jogo. Cada mudança traz o motivo em 'why'.",
+    "Pista sem regra própria em 'tracks': o setup parte da semente sem ajuste de asa/marchas/alturas."
+  ],
+  "conditions": {
+    "dry": {
+      "name": "Dry",
+      "label": "Seco",
+      "seed": "dry",
+      "changes": []
+    },
+    "wet": {
+      "name": "Wet",
+      "label": "Chuva",
+      "seed": "wet",
+      "changes": []
+    }
+  },
+  "tracks": {},
+  "sessions": {
+    "race": {
+      "name": "Race",
+      "changes": []
+    },
+    "quali": {
+      "name": "Quali",
+      "changes": [
+        {
+          "param": "GENERAL.FuelSetting",
+          "value": 11,
+          "why": "tanque curto para a volta lançada (0.16 = 16 L; índice visto num setup de qualy)"
+        }
+      ]
+    }
+  },
+  "semantics": {
+    "FrontAntiSwaySetting": {
+      "increase": "stiffer",
+      "confidence": "inferred",
+      "evidence": "posições P1, P3 crescem com o índice; assumindo que posição maior é mais dura"
+    },
+    "RearAntiSwaySetting": {
+      "increase": "stiffer",
+      "confidence": "inferred",
+      "evidence": "posições P1.. crescem com o índice; assumindo que posição maior é mais dura"
+    },
+    "DiffPowerSetting": {
+      "increase": "more_lock",
+      "confidence": "label",
+      "evidence": "o percentual de travamento sobe com o índice: 30% (4), 35% (5), 40% (6)"
+    },
+    "DiffCoastSetting": {
+      "increase": "more_lock",
+      "confidence": "label",
+      "evidence": "o percentual sobe com o índice: 45% (7), 60% (10), 80% (14), 85% (15)"
+    },
+    "CamberSetting": {
+      "increase": null,
+      "confidence": "unknown",
+      "evidence": "no Cadillac, atrás o índice 19 é -1,1 grau e o 20 é -1,0 grau: o índice não segue a cambagem. Ajuste na garagem"
+    },
+    "SpringSetting": {
+      "increase": "stiffer",
+      "confidence": "inferred",
+      "evidence": "rótulos numéricos crescem com o índice (4 no 3, 6 no 5); assumindo mola mais dura"
+    }
+  },
+  "car_id": "cadillac_v_series_r",
+  "version": "0.2"
+}

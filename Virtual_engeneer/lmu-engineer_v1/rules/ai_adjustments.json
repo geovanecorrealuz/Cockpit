@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "notes": [
+    "Grupos de ajuste que a IA pode escolher. A IA nunca cita índice nem chave do arquivo: só o id do grupo, o efeito e os passos."
+  ],
+  "groups": [
+    {
+      "id": "front_springs",
+      "name": "Molas dianteiras",
+      "param": "FRONTLEFT|FRONTRIGHT.SpringSetting"
+    },
+    {
+      "id": "rear_springs",
+      "name": "Molas traseiras",
+      "param": "REARLEFT|REARRIGHT.SpringSetting"
+    },
+    {
+      "id": "front_arb",
+      "name": "Barra estabilizadora dianteira",
+      "param": "SUSPENSION.FrontAntiSwaySetting"
+    },
+    {
+      "id": "rear_arb",
+      "name": "Barra estabilizadora traseira",
+      "param": "SUSPENSION.RearAntiSwaySetting"
+    },
+    {
+      "id": "front_ride_height",
+      "name": "Altura dianteira",
+      "param": "FRONTLEFT|FRONTRIGHT.RideHeightSetting"
+    },
+    {
+      "id": "rear_ride_height",
+      "name": "Altura traseira",
+      "param": "REARLEFT|REARRIGHT.RideHeightSetting"
+    },
+    {
+      "id": "front_camber",
+      "name": "Câmber dianteiro",
+      "param": "FRONTLEFT|FRONTRIGHT.CamberSetting"
+    },
+    {
+      "id": "rear_camber",
+      "name": "Câmber traseiro",
+      "param": "REARLEFT|REARRIGHT.CamberSetting"
+    },
+    {
+      "id": "front_slow_bump",
+      "name": "Compressão lenta dianteira",
+      "param": "FRONTLEFT|FRONTRIGHT.SlowBumpSetting"
+    },
+    {
+      "id": "front_fast_bump",
+      "name": "Compressão rápida dianteira",
+      "param": "FRONTLEFT|FRONTRIGHT.FastBumpSetting"
+    },
+    {
+      "id": "front_slow_rebound",
+      "name": "Retorno lento dianteira",
+      "param": "FRONTLEFT|FRONTRIGHT.SlowReboundSetting"
+    },
+    {
+      "id": "front_fast_rebound",
+      "name": "Retorno rápido dianteira",
+      "param": "FRONTLEFT|FRONTRIGHT.FastReboundSetting"
+    },
+    {
+      "id": "rear_slow_bump",
+      "name": "Compressão lenta traseira",
+      "param": "REARLEFT|REARRIGHT.SlowBumpSetting"
+    },
+    {
+      "id": "rear_fast_bump",
+      "name": "Compressão rápida traseira",
+      "param": "REARLEFT|REARRIGHT.FastBumpSetting"
+    },
+    {
+      "id": "rear_slow_rebound",
+      "name": "Retorno lento traseira",
+      "param": "REARLEFT|REARRIGHT.SlowReboundSetting"
+    },
+    {
+      "id": "rear_fast_rebound",
+      "name": "Retorno rápido traseira",
+      "param": "REARLEFT|REARRIGHT.FastReboundSetting"
+    },
+    {
+      "id": "brake_bias",
+      "name": "Distribuição de freio",
+      "param": "CONTROLS.RearBrakeSetting"
+    },
+    {
+      "id": "brake_pressure",
+      "name": "Pressão de freio",
+      "param": "CONTROLS.BrakePressureSetting"
+    },
+    {
+      "id": "diff_preload",
+      "name": "Pré-carga do diferencial",
+      "param": "DRIVELINE.DiffPreloadSetting"
+    },
+    {
+      "id": "diff_power",
+      "name": "Diferencial em potência",
+      "param": "DRIVELINE.DiffPowerSetting"
+    },
+    {
+      "id": "diff_coast",
+      "name": "Diferencial em coast",
+      "param": "DRIVELINE.DiffCoastSetting"
+    },
+    {
+      "id": "rear_wing",
+      "name": "Asa traseira",
+      "param": "REARWING.RWSetting"
+    },
+    {
+      "id": "tc_map",
+      "name": "Mapa de TC",
+      "param": "CONTROLS.TractionControlMapSetting"
+    },
+    {
+      "id": "tc_power_cut",
+      "name": "TC corte de potência",
+      "param": "CONTROLS.TCPowerCutMapSetting"
+    },
+    {
+      "id": "rear_toe",
+      "name": "Convergência traseira",
+      "param": "SUSPENSION.RearToeInSetting"
+    }
+  ]
+}

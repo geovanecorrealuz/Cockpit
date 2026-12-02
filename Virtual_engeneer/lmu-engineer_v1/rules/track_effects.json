@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "notes": [
+    "Efeitos RELATIVOS ao setup de referencia, por pista. 'steps' = passos de indice (nos ajustes de altura, 1 passo = ~1 mm).",
+    "So sao aplicados quando o sentido do indice daquele ajuste esta provado (rotulo, guia ou setups ensinados). Senao viram dica no relatorio.",
+    "Fonte 'geral' = conhecimento geral de engenharia/circuito, nao medido no LMU: confirme no jogo."
+  ],
+  "effects": {
+    "sebring": [
+      {"param": "FRONTLEFT|FRONTRIGHT|REARLEFT|REARRIGHT.RideHeightSetting", "want": "taller", "steps": 3,
+       "why": "pista de concreto muito ondulada: mais altura evita bater o fundo", "source": "geral"},
+      {"param": "FRONTLEFT|FRONTRIGHT|REARLEFT|REARRIGHT.FastBumpSetting", "want": "softer", "steps": 1,
+       "why": "compressão rápida mais mole absorve melhor as ondulações", "source": "geral"}
+    ],
+    "cota": [
+      {"param": "FRONTLEFT|FRONTRIGHT|REARLEFT|REARRIGHT.RideHeightSetting", "want": "taller", "steps": 2,
+       "why": "pista ondulada: um pouco mais de altura", "source": "geral"}
+    ],
+    "spa": [
+      {"param": "FRONTLEFT|FRONTRIGHT|REARLEFT|REARRIGHT.RideHeightSetting", "want": "taller", "steps": 1,
+       "why": "compressão forte na Eau Rouge pode bater o fundo", "source": "geral"}
+    ],
+    "daytona": [
+      {"param": "FRONTLEFT|FRONTRIGHT|REARLEFT|REARRIGHT.RideHeightSetting", "want": "taller", "steps": 2,
+       "why": "a inclinação do anel comprime a suspensão", "source": "geral"}
+    ],
+    "monza": [
+      {"param": "REARWING.RWSetting", "want": "less_downforce", "steps": 2,
+       "why": "pista de menor carga do calendário: velocidade final manda", "source": "guia (Overtake.gg)"}
+    ],
+    "lemans": [
+      {"param": "REARWING.RWSetting", "want": "less_downforce", "steps": 1,
+       "why": "retas longas: velocidade final manda", "source": "guia (Overtake.gg)"}
+    ]
+  }
+}
