@@ -1,0 +1,453 @@
+{
+  "version": "0.2",
+  "notes": [
+    "Sintomas e remédios valem para todos os carros. 'semantics' é a base; cada carro pode sobrescrever em rules/<carro>.json.",
+    "O sentido do índice vem dos rótulos dos setups reais ('label') ou de documentação ('documented'). 'inferred' só é aplicado com 'Permitir suposições'; 'unknown' vira instrução manual."
+  ],
+  "semantics": {
+    "FrontAntiSwaySetting": {
+      "increase": "stiffer",
+      "confidence": "label",
+      "evidence": "rótulos D18 (índice 1) e D22 (índice 6): o diâmetro cresce com o índice"
+    },
+    "RearAntiSwaySetting": {
+      "increase": "stiffer",
+      "confidence": "documented",
+      "evidence": "guia Patagonia Sim Racing (LMU): barra traseira mais dura = mais rotação/sobresterço; mesma convenção da dianteira (rótulos D18 -> D22)"
+    },
+    "SlowBumpSetting": {
+      "increase": "stiffer",
+      "confidence": "label",
+      "evidence": "rótulos '1 (soft)' no índice 0 e '12 (hard)' no índice 11"
+    },
+    "FastBumpSetting": {
+      "increase": "stiffer",
+      "confidence": "label",
+      "evidence": "rótulos '1' no índice 0 e '12 (hard)' no índice 11"
+    },
+    "SlowReboundSetting": {
+      "increase": "stiffer",
+      "confidence": "label",
+      "evidence": "rótulos '1' no índice 0 e '12 (hard)' no índice 11"
+    },
+    "FastReboundSetting": {
+      "increase": "stiffer",
+      "confidence": "label",
+      "evidence": "rótulo '12 (hard)' no índice 11"
+    },
+    "RideHeightSetting": {
+      "increase": "taller",
+      "confidence": "label",
+      "evidence": "4,4 cm (índice 9) e 4,6 cm (11) na frente; 6,4 cm (18) e 6,7 cm (21) atrás"
+    },
+    "BrakePressureSetting": {
+      "increase": "more_pressure",
+      "confidence": "label",
+      "evidence": "96 kgf (índice 56) e 105 kgf (65)"
+    },
+    "DiffPreloadSetting": {
+      "increase": "more_lock",
+      "confidence": "label",
+      "evidence": "75 Nm (índice 15) e 160 Nm (32)"
+    },
+    "DiffPowerSetting": {
+      "increase": "more_lock",
+      "confidence": "inferred",
+      "evidence": "o ângulo da rampa cai de 45 para 25 graus com o índice (2 para 4); rampa menor trava mais"
+    },
+    "DiffCoastSetting": {
+      "increase": "more_lock",
+      "confidence": "inferred",
+      "evidence": "o ângulo da rampa cai de 45 para 25 graus com o índice (2 para 4); rampa menor trava mais"
+    },
+    "CamberSetting": {
+      "increase": "more_negative_camber",
+      "confidence": "label",
+      "evidence": "-0,9 grau (índice 6) e -1,5 grau (11)"
+    },
+    "RWSetting": {
+      "increase": "more_downforce",
+      "confidence": "inferred",
+      "evidence": "P5 (índice 4) e P6 (5); assumindo que posição maior dá mais carga"
+    },
+    "SpringSetting": {
+      "increase": "stiffer",
+      "confidence": "documented",
+      "evidence": "traseira: 950 lbf/in (índice 2) e 1100 lbf/in (3) nos rótulos; guia Patagonia Sim Racing (LMU): \"mola maior = mais dura\" na frente e na traseira; a dianteira só tem um índice visto nos seus setups",
+      "label_up": "stiffer"
+    },
+    "RearToeInSetting": {
+      "increase": "more_toe_in",
+      "confidence": "inferred",
+      "evidence": "0,00 grau (16), 0,12 (18) e 0,18 (19); assumindo valor positivo como convergência"
+    },
+    "RearBrakeSetting": {
+      "increase": "more_rear_bias",
+      "confidence": "label",
+      "evidence": "o rótulo é frente:trás e a parte da frente cai conforme o índice sobe, em 4 carros (Cadillac: 55.5:44.5 no 10, 53.7:46.3 no 14, 52.3:47.7 no 17; Oreca: 52.8 no 16, 52.3 no 17)"
+    },
+    "TractionControlMapSetting": {
+      "increase": "more_intervention",
+      "confidence": "documented",
+      "evidence": "documentado: o guia Sim Racing Cockpit trata TC alto (7 ou 8) como rede de segurança e baixar TC slip/power como forma de rodar mais; nos setups reais de chuva o mapa é maior que no seco (Cadillac: 9 na chuva, 7 no seco)"
+    },
+    "TCPowerCutMapSetting": {
+      "increase": "more_intervention",
+      "confidence": "documented",
+      "evidence": "documentado: o guia Sim Racing Cockpit trata TC alto (7 ou 8) como rede de segurança e baixar TC slip/power como forma de rodar mais; nos setups reais de chuva o mapa é maior que no seco (Cadillac: 9 na chuva, 7 no seco)"
+    },
+    "TCSlipAngleMapSetting": {
+      "increase": null,
+      "confidence": "unknown",
+      "evidence": "fontes discordam: o guia Patagonia diz que no TC Slip Angle valor MENOR intervém antes, e outro guia trata TC alto como mais seguro. Ajuste isso à mão no jogo até haver prova"
+    }
+  },
+  "symptoms": {
+    "subesterco_entrada": {
+      "name": "Sai de frente na entrada da curva",
+      "aliases": [
+        "sai de frente na entrada",
+        "subesterco na entrada",
+        "nao vira na entrada",
+        "frente nao entra"
+      ],
+      "remedies": [
+        {
+          "param": "CONTROLS.RearBrakeSetting",
+          "want": "more_rear_bias",
+          "intent": "Mover a distribuição de freio para trás",
+          "why": "freio muito na frente dá estabilidade, mas aumenta o subesterço na entrada",
+          "source": "guia Coach Dave Academy",
+          "confirm_with": "esterço alto com pouca rotação do carro na entrada; dianteiras mais quentes que as traseiras"
+        },
+        {
+          "param": "SUSPENSION.FrontAntiSwaySetting",
+          "want": "softer",
+          "intent": "Amaciar a barra estabilizadora dianteira",
+          "why": "barra dianteira mais dura empurra o carro para o subesterço",
+          "source": "guia Coach Dave Academy",
+          "confirm_with": "esterço alto com pouca rotação do carro"
+        },
+        {
+          "param": "FRONTLEFT|FRONTRIGHT.CamberSetting",
+          "want": "more_negative_camber",
+          "intent": "Mais cambagem negativa na dianteira",
+          "why": "dá mais pegada ao pneu dianteiro externo na entrada",
+          "source": "hipótese de engenharia",
+          "confirm_with": "perfil térmico do pneu dianteiro (interna, central, externa): a borda interna não pode passar muito da externa"
+        }
+      ]
+    },
+    "subesterco_meio": {
+      "name": "Sai de frente no meio da curva",
+      "aliases": [
+        "sai de frente no meio",
+        "subesterco no meio",
+        "subesterco em curva longa",
+        "frente escorrega no meio"
+      ],
+      "remedies": [
+        {
+          "param": "SUSPENSION.FrontAntiSwaySetting",
+          "want": "softer",
+          "intent": "Amaciar a barra estabilizadora dianteira",
+          "why": "barra dianteira mais dura empurra o carro para o subesterço",
+          "source": "guia Coach Dave Academy",
+          "confirm_with": "esterço alto com pouca rotação do carro"
+        },
+        {
+          "param": "SUSPENSION.RearAntiSwaySetting",
+          "want": "stiffer",
+          "intent": "Endurecer a barra estabilizadora traseira",
+          "why": "barra traseira mais dura adiciona rotação",
+          "source": "guia Coach Dave Academy",
+          "confirm_with": "esterço alto com pouca rotação do carro"
+        },
+        {
+          "param": "FRONTLEFT|FRONTRIGHT.CamberSetting",
+          "want": "more_negative_camber",
+          "intent": "Mais cambagem negativa na dianteira",
+          "why": "dá mais pegada à dianteira externa no meio da curva",
+          "source": "hipótese de engenharia",
+          "confirm_with": "perfil térmico do pneu dianteiro"
+        }
+      ]
+    },
+    "subesterco_saida": {
+      "name": "Sai de frente na saída da curva, sob aceleração",
+      "aliases": [
+        "sai de frente na saida",
+        "subesterco na saida",
+        "frente abre ao acelerar",
+        "abre a frente na saida"
+      ],
+      "remedies": [
+        {
+          "param": "DRIVELINE.DiffPowerSetting",
+          "want": "less_lock",
+          "intent": "Soltar o diferencial sob aceleração",
+          "why": "diferencial muito travado sob potência empurra a frente para fora",
+          "source": "hipótese de engenharia",
+          "confirm_with": "esterço aberto ao acelerar com as duas traseiras girando iguais"
+        },
+        {
+          "param": "DRIVELINE.DiffPreloadSetting",
+          "want": "less_lock",
+          "intent": "Reduzir a pré-carga do diferencial",
+          "why": "pré-carga alta mantém o carro travado também na saída",
+          "source": "hipótese de engenharia",
+          "confirm_with": "esterço aberto ao acelerar"
+        },
+        {
+          "param": "SUSPENSION.FrontAntiSwaySetting",
+          "want": "softer",
+          "intent": "Amaciar a barra estabilizadora dianteira",
+          "why": "barra dianteira mais dura empurra o carro para o subesterço",
+          "source": "guia Coach Dave Academy",
+          "confirm_with": "esterço alto com pouca rotação do carro"
+        }
+      ]
+    },
+    "sobresterco_entrada": {
+      "name": "Traseira sai na entrada da curva",
+      "aliases": [
+        "sai de traseira na entrada",
+        "sobresterco na entrada",
+        "traseira solta na entrada",
+        "traseira foge na freada"
+      ],
+      "remedies": [
+        {
+          "param": "CONTROLS.RearBrakeSetting",
+          "want": "more_front_bias",
+          "intent": "Mover a distribuição de freio para a frente",
+          "why": "freio mais atrás ajuda a girar o carro, mas solta a traseira; mais na frente estabiliza",
+          "source": "guia Coach Dave Academy",
+          "confirm_with": "traseiras deslizando antes das dianteiras na freada"
+        },
+        {
+          "param": "DRIVELINE.DiffCoastSetting",
+          "want": "less_lock",
+          "intent": "Soltar o diferencial na desaceleração",
+          "why": "diferencial muito travado ao tirar o pé desestabiliza a traseira na entrada",
+          "source": "hipótese de engenharia",
+          "confirm_with": "traseira rodando mais rápido que a dianteira ao soltar o freio"
+        },
+        {
+          "param": "SUSPENSION.FrontAntiSwaySetting",
+          "want": "stiffer",
+          "intent": "Endurecer a barra estabilizadora dianteira",
+          "why": "barra dianteira mais dura reduz a rotação do carro",
+          "source": "guia Coach Dave Academy",
+          "confirm_with": "carro girando mais do que o esterço pede"
+        },
+        {
+          "param": "SUSPENSION.RearAntiSwaySetting",
+          "want": "softer",
+          "intent": "Amaciar a barra estabilizadora traseira",
+          "why": "barra traseira mais mole reduz a rotação do carro",
+          "source": "guia Coach Dave Academy",
+          "confirm_with": "carro girando mais do que o esterço pede"
+        }
+      ]
+    },
+    "sobresterco_meio": {
+      "name": "Traseira sai no meio da curva",
+      "aliases": [
+        "sai de traseira no meio",
+        "sobresterco no meio",
+        "traseira solta no meio",
+        "traseira escorrega na curva"
+      ],
+      "remedies": [
+        {
+          "param": "SUSPENSION.RearAntiSwaySetting",
+          "want": "softer",
+          "intent": "Amaciar a barra estabilizadora traseira",
+          "why": "barra traseira mais mole reduz a rotação do carro",
+          "source": "guia Coach Dave Academy",
+          "confirm_with": "carro girando mais do que o esterço pede"
+        },
+        {
+          "param": "REARWING.RWSetting",
+          "want": "more_downforce",
+          "intent": "Mais asa traseira",
+          "why": "mais carga atrás estabiliza o carro em curvas rápidas, ao custo de velocidade final",
+          "source": "hipótese de engenharia",
+          "confirm_with": "downforce traseiro baixo em relação ao dianteiro nas curvas rápidas"
+        },
+        {
+          "param": "SUSPENSION.FrontAntiSwaySetting",
+          "want": "stiffer",
+          "intent": "Endurecer a barra estabilizadora dianteira",
+          "why": "barra dianteira mais dura reduz a rotação do carro",
+          "source": "guia Coach Dave Academy",
+          "confirm_with": "carro girando mais do que o esterço pede"
+        }
+      ]
+    },
+    "sobresterco_saida": {
+      "name": "Traseira sai na saída da curva, sob aceleração",
+      "aliases": [
+        "sai de traseira na saida",
+        "sobresterco na saida",
+        "traseira solta ao acelerar",
+        "traseira escapa na saida",
+        "patina na saida"
+      ],
+      "remedies": [
+        {
+          "param": "CONTROLS.TractionControlMapSetting,CONTROLS.TCPowerCutMapSetting,CONTROLS.TCSlipAngleMapSetting",
+          "want": "more_intervention",
+          "intent": "Controle de tração mais atuante",
+          "why": "o TC corta potência antes de a traseira perder a aderência",
+          "source": "hipótese de engenharia",
+          "confirm_with": "roda traseira girando bem mais rápido que a dianteira sob aceleração"
+        },
+        {
+          "param": "DRIVELINE.DiffPowerSetting",
+          "want": "more_lock",
+          "intent": "Travar mais o diferencial sob aceleração",
+          "why": "mais travamento mantém as duas rodas traseiras no mesmo ritmo e estabiliza a saída",
+          "source": "hipótese de engenharia",
+          "confirm_with": "diferença de rotação entre as rodas traseiras sob aceleração"
+        },
+        {
+          "param": "SUSPENSION.RearAntiSwaySetting",
+          "want": "softer",
+          "intent": "Amaciar a barra estabilizadora traseira",
+          "why": "barra traseira mais mole dá mais aderência atrás na saída",
+          "source": "hipótese de engenharia",
+          "confirm_with": "traseira escorregando sob aceleração"
+        },
+        {
+          "param": "REARWING.RWSetting",
+          "want": "more_downforce",
+          "intent": "Mais asa traseira",
+          "why": "mais carga atrás ajuda a segurar a saída de curvas rápidas",
+          "source": "hipótese de engenharia",
+          "confirm_with": "downforce traseiro baixo nas saídas rápidas"
+        }
+      ]
+    },
+    "trava_freio_dianteiro": {
+      "name": "Trava as rodas dianteiras na frenagem",
+      "aliases": [
+        "trava a frente",
+        "trava dianteira",
+        "trava os freios da frente",
+        "trava muito os freios",
+        "fumaca na frente"
+      ],
+      "remedies": [
+        {
+          "param": "CONTROLS.BrakePressureSetting",
+          "want": "less_pressure",
+          "intent": "Reduzir a pressão de freio",
+          "why": "pressão menor baixa o pico de força e o risco de travar",
+          "source": "hipótese de engenharia",
+          "confirm_with": "qual roda para de girar primeiro (rotation) e a brake_pressure nesse momento"
+        },
+        {
+          "param": "CONTROLS.RearBrakeSetting",
+          "want": "more_rear_bias",
+          "intent": "Mover a distribuição de freio para trás",
+          "why": "tirar freio da frente reduz o travamento dianteiro",
+          "source": "guia Coach Dave Academy",
+          "confirm_with": "rodas dianteiras param de girar antes das traseiras"
+        }
+      ]
+    },
+    "trava_freio_traseiro": {
+      "name": "Trava as rodas traseiras na frenagem",
+      "aliases": [
+        "trava a traseira",
+        "trava traseira",
+        "trava os freios de tras",
+        "traseira trava na freada"
+      ],
+      "remedies": [
+        {
+          "param": "CONTROLS.RearBrakeSetting",
+          "want": "more_front_bias",
+          "intent": "Mover a distribuição de freio para a frente",
+          "why": "mais freio na frente alivia as traseiras e evita travar atrás",
+          "source": "guia Coach Dave Academy",
+          "confirm_with": "rodas traseiras param de girar antes das dianteiras"
+        },
+        {
+          "param": "CONTROLS.BrakePressureSetting",
+          "want": "less_pressure",
+          "intent": "Reduzir a pressão de freio",
+          "why": "pressão menor baixa o pico de força e o risco de travar",
+          "source": "hipótese de engenharia",
+          "confirm_with": "brake_pressure no momento do travamento"
+        },
+        {
+          "param": "DRIVELINE.DiffCoastSetting",
+          "want": "less_lock",
+          "intent": "Soltar o diferencial na desaceleração",
+          "why": "diferencial travado ao frear transmite freio-motor às traseiras",
+          "source": "hipótese de engenharia",
+          "confirm_with": "traseiras travando ao soltar o acelerador, antes de frear"
+        }
+      ]
+    },
+    "toca_no_chao": {
+      "name": "O fundo do carro bate no chão",
+      "aliases": [
+        "bate o fundo",
+        "raspa o assoalho",
+        "toca no chao",
+        "bate no chao",
+        "raspa no chao"
+      ],
+      "remedies": [
+        {
+          "param": "FRONTLEFT|FRONTRIGHT|REARLEFT|REARRIGHT.RideHeightSetting",
+          "want": "taller",
+          "intent": "Subir a altura do carro",
+          "why": "mais altura evita encostar o fundo; custa um pouco de carga aerodinâmica",
+          "source": "hipótese de engenharia",
+          "confirm_with": "altura dianteira e traseira mínimas (front_ride_height, rear_ride_height) perto de zero"
+        },
+        {
+          "param": "FRONTLEFT|FRONTRIGHT|REARLEFT|REARRIGHT.SpringSetting",
+          "want": "stiffer",
+          "intent": "Molas mais duras",
+          "why": "mola mais dura deixa a suspensão afundar menos sob carga aerodinâmica",
+          "source": "hipótese de engenharia",
+          "confirm_with": "curso da suspensão (suspension_deflection) no limite em reta e freada"
+        }
+      ]
+    },
+    "instavel_na_reta": {
+      "name": "Carro instável em alta velocidade",
+      "aliases": [
+        "instavel na reta",
+        "leve na reta",
+        "solto na reta",
+        "balanca na mulsanne",
+        "instavel em alta"
+      ],
+      "remedies": [
+        {
+          "param": "REARWING.RWSetting",
+          "want": "more_downforce",
+          "intent": "Mais asa traseira",
+          "why": "mais carga atrás estabiliza o carro em alta velocidade, ao custo de velocidade final",
+          "source": "hipótese de engenharia",
+          "confirm_with": "downforce traseiro baixo em relação ao dianteiro em reta"
+        },
+        {
+          "param": "SUSPENSION.RearToeInSetting",
+          "want": "more_toe_in",
+          "intent": "Mais convergência na traseira",
+          "why": "convergência traseira maior dá estabilidade em linha reta, com mais desgaste",
+          "source": "hipótese de engenharia",
+          "confirm_with": "correções de esterço em reta"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1514 @@
+{
+  "car_id": "ferrari_499p",
+  "name": "Ferrari 499P",
+  "file_name": "Ferrari_499P",
+  "game": "LMU",
+  "identity": {
+    "vehicle_class_setting": "Ferrari_499P Hypercar WEC2025",
+    "upgrade_setting": "(238,0,0,0)",
+    "veh_path_hint": "VEH=C:\\Program Files (x86)\\Steam\\steamapps\\common\\Le Mans Ultimate\\Installed\\Vehicles\\Ferrari_499P_2023\\1.45\\397_25_499P.VEH"
+  },
+  "sources": {
+    "bah_cr": {
+      "file": "ferrari_499p_bah_cr.svm",
+      "native": true,
+      "vehicle_class_setting": "Ferrari_499P Hypercar WEC2025"
+    }
+  },
+  "parameters": {
+    "GENERAL": {
+      "Notes": {
+        "kind": "text",
+        "adjust": "unknown"
+      },
+      "Symmetric": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "1": {
+            "bah_cr": ""
+          }
+        }
+      },
+      "CGHeightSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "Non-adjustable"
+          }
+        }
+      },
+      "CGRightSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "Non-adjustable"
+          }
+        }
+      },
+      "CGRearSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "Non-adjustable"
+          }
+        }
+      },
+      "WedgeSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "N/A"
+          }
+        }
+      },
+      "FuelSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "77": {
+            "bah_cr": "0.82"
+          }
+        }
+      },
+      "FuelCapacitySetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "82.0L (30.6 laps)"
+          }
+        }
+      },
+      "VirtualEnergySetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "100": {
+            "bah_cr": "100% (29.2 laps)"
+          }
+        }
+      },
+      "NumPitstopsSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "0"
+          }
+        }
+      },
+      "Pitstop1Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "88": {
+            "bah_cr": "N/A"
+          }
+        }
+      },
+      "Pitstop2Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "88": {
+            "bah_cr": "N/A"
+          }
+        }
+      },
+      "Pitstop3Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "88": {
+            "bah_cr": "N/A"
+          }
+        }
+      }
+    },
+    "LEFTFENDER": {
+      "FenderFlareSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "N/A"
+          }
+        }
+      }
+    },
+    "RIGHTFENDER": {
+      "FenderFlareSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "N/A"
+          }
+        }
+      }
+    },
+    "FRONTWING": {
+      "FWSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "Standard"
+          }
+        }
+      }
+    },
+    "REARWING": {
+      "RWSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "9": {
+            "bah_cr": "P10"
+          }
+        }
+      }
+    },
+    "BODYAERO": {
+      "WaterRadiatorSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "1": {
+            "bah_cr": "25%"
+          }
+        }
+      },
+      "OilRadiatorSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "1": {
+            "bah_cr": "25%"
+          }
+        }
+      },
+      "BrakeDuctSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "Open"
+          }
+        }
+      },
+      "BrakeDuctRearSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "Open"
+          }
+        }
+      }
+    },
+    "SUSPENSION": {
+      "FrontWheelTrackSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "Non-adjustable"
+          }
+        }
+      },
+      "RearWheelTrackSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "Non-adjustable"
+          }
+        }
+      },
+      "FrontAntiSwaySetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "24": {
+            "bah_cr": "E-P4"
+          }
+        }
+      },
+      "RearAntiSwaySetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "1": {
+            "bah_cr": "A-P1"
+          }
+        }
+      },
+      "FrontToeInSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "14": {
+            "bah_cr": "-0.12 deg"
+          }
+        }
+      },
+      "FrontToeOffsetSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "N/A"
+          }
+        }
+      },
+      "RearToeInSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "19": {
+            "bah_cr": "0.18 deg"
+          }
+        }
+      },
+      "RearToeOffsetSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "N/A"
+          }
+        }
+      },
+      "LeftCasterSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "Non-adjustable"
+          }
+        }
+      },
+      "RightCasterSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "Non-adjustable"
+          }
+        }
+      },
+      "LeftTrackBarSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "N/A"
+          }
+        }
+      },
+      "RightTrackBarSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "N/A"
+          }
+        }
+      },
+      "Front3rdPackerSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "5": {
+            "bah_cr": "0.5 cm"
+          }
+        }
+      },
+      "Front3rdSpringSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "4": {
+            "bah_cr": "4"
+          }
+        }
+      },
+      "Front3rdTenderSpringSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "Detached"
+          }
+        }
+      },
+      "Front3rdTenderTravelSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "Detached"
+          }
+        }
+      },
+      "Front3rdSlowBumpSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "2": {
+            "bah_cr": "3"
+          }
+        }
+      },
+      "Front3rdFastBumpSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "3": {
+            "bah_cr": "4"
+          }
+        }
+      },
+      "Front3rdSlowReboundSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "2": {
+            "bah_cr": "3"
+          }
+        }
+      },
+      "Front3rdFastReboundSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "3": {
+            "bah_cr": "4"
+          }
+        }
+      },
+      "Rear3rdPackerSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "13": {
+            "bah_cr": "1.3 cm"
+          }
+        }
+      },
+      "Rear3rdSpringSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "5": {
+            "bah_cr": "5"
+          }
+        }
+      },
+      "Rear3rdTenderSpringSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "Detached"
+          }
+        }
+      },
+      "Rear3rdTenderTravelSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "Detached"
+          }
+        }
+      },
+      "Rear3rdSlowBumpSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "2": {
+            "bah_cr": "3"
+          }
+        }
+      },
+      "Rear3rdFastBumpSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "2": {
+            "bah_cr": "3"
+          }
+        }
+      },
+      "Rear3rdSlowReboundSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "2": {
+            "bah_cr": "3"
+          }
+        }
+      },
+      "Rear3rdFastReboundSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "2": {
+            "bah_cr": "3"
+          }
+        }
+      },
+      "ChassisAdj00Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "Alternative"
+          }
+        }
+      },
+      "ChassisAdj01Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "N/A"
+          }
+        }
+      },
+      "ChassisAdj02Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "N/A"
+          }
+        }
+      },
+      "ChassisAdj03Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "N/A"
+          }
+        }
+      },
+      "ChassisAdj04Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "N/A"
+          }
+        }
+      },
+      "ChassisAdj05Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "N/A"
+          }
+        }
+      },
+      "ChassisAdj06Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "N/A"
+          }
+        }
+      },
+      "ChassisAdj07Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "N/A"
+          }
+        }
+      },
+      "ChassisAdj08Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "N/A"
+          }
+        }
+      },
+      "ChassisAdj09Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "N/A"
+          }
+        }
+      },
+      "ChassisAdj10Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "N/A"
+          }
+        }
+      },
+      "ChassisAdj11Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "N/A"
+          }
+        }
+      }
+    },
+    "CONTROLS": {
+      "SteerLockSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "400 (16) deg"
+          }
+        }
+      },
+      "RearBrakeSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "19": {
+            "bah_cr": "51.4:48.6"
+          }
+        }
+      },
+      "BrakeMigrationSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "2.5% F"
+          }
+        }
+      },
+      "BrakePressureSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "76": {
+            "bah_cr": "116 kgf (97%)"
+          }
+        }
+      },
+      "HandfrontbrakePressSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "0%"
+          }
+        }
+      },
+      "HandbrakePressSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "N/A"
+          }
+        }
+      },
+      "TCSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "Available"
+          }
+        }
+      },
+      "ABSSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "N/A"
+          }
+        }
+      },
+      "TractionControlMapSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "9": {
+            "bah_cr": "9"
+          }
+        }
+      },
+      "TCPowerCutMapSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "6": {
+            "bah_cr": "6"
+          }
+        }
+      },
+      "TCSlipAngleMapSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "9": {
+            "bah_cr": "9"
+          }
+        }
+      },
+      "AntilockBrakeSystemMapSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "N/A"
+          }
+        }
+      }
+    },
+    "ENGINE": {
+      "RevLimitSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "8,500"
+          }
+        }
+      },
+      "EngineBoostSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "N/A"
+          }
+        }
+      },
+      "RegenerationMapSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "10": {
+            "bah_cr": "200kW"
+          }
+        }
+      },
+      "ElectricMotorMapSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "5": {
+            "bah_cr": "100kW"
+          }
+        }
+      },
+      "EngineMixtureSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "Full"
+          }
+        }
+      },
+      "EngineBrakingMapSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "N/A"
+          }
+        }
+      }
+    },
+    "DRIVELINE": {
+      "FinalDriveSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "2.98:1"
+          }
+        }
+      },
+      "ReverseSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "2.07 (6.18)"
+          }
+        }
+      },
+      "Gear1Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "2.85 (8.49)"
+          }
+        }
+      },
+      "Gear2Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "2.20 (6.56)"
+          }
+        }
+      },
+      "Gear3Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "1.82 (5.44)"
+          }
+        }
+      },
+      "Gear4Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "1.56 (4.64)"
+          }
+        }
+      },
+      "Gear5Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "1.35 (4.02)"
+          }
+        }
+      },
+      "Gear6Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "1.19 (3.55)"
+          }
+        }
+      },
+      "Gear7Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "1.05 (3.14)"
+          }
+        }
+      },
+      "RatioSetSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "Short"
+          }
+        }
+      },
+      "DiffPumpSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "N/A"
+          }
+        }
+      },
+      "DiffPowerSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "4": {
+            "bah_cr": "30%"
+          }
+        }
+      },
+      "DiffCoastSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "10": {
+            "bah_cr": "60%"
+          }
+        }
+      },
+      "DiffPreloadSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "10": {
+            "bah_cr": "50 Nm"
+          }
+        }
+      },
+      "FrontDiffPumpSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "N/A"
+          }
+        }
+      },
+      "FrontDiffPowerSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "10%"
+          }
+        }
+      },
+      "FrontDiffCoastSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "10%"
+          }
+        }
+      },
+      "FrontDiffPreloadSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "0 Nm"
+          }
+        }
+      },
+      "RearSplitSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": " 0.0:100.0"
+          }
+        }
+      },
+      "GearAutoUpShiftSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "Off"
+          }
+        }
+      },
+      "GearAutoDownShiftSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "Off"
+          }
+        }
+      }
+    },
+    "FRONTLEFT": {
+      "CamberSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "30": {
+            "bah_cr": "-1.0 deg"
+          }
+        }
+      },
+      "PressureSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "131 kPa"
+          }
+        }
+      },
+      "PackerSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "0.0 cm"
+          }
+        }
+      },
+      "SpringSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "12.58mm"
+          }
+        }
+      },
+      "TenderSpringSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "Detached"
+          }
+        }
+      },
+      "TenderTravelSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "Detached"
+          }
+        }
+      },
+      "SpringRubberSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "Detached"
+          }
+        }
+      },
+      "RideHeightSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "8": {
+            "bah_cr": "4.8 cm"
+          }
+        }
+      },
+      "SlowBumpSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "2": {
+            "bah_cr": "3"
+          }
+        }
+      },
+      "FastBumpSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "3": {
+            "bah_cr": "4"
+          }
+        }
+      },
+      "SlowReboundSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "4": {
+            "bah_cr": "5"
+          }
+        }
+      },
+      "FastReboundSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "3": {
+            "bah_cr": "4"
+          }
+        }
+      },
+      "BrakeDiscSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "4.00 cm"
+          }
+        }
+      },
+      "BrakePadSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "1"
+          }
+        }
+      },
+      "CompoundSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "Medium"
+          }
+        }
+      }
+    },
+    "FRONTRIGHT": {
+      "CamberSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "30": {
+            "bah_cr": "-1.0 deg"
+          }
+        }
+      },
+      "PressureSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "131 kPa"
+          }
+        }
+      },
+      "PackerSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "0.0 cm"
+          }
+        }
+      },
+      "SpringSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "12.58mm"
+          }
+        }
+      },
+      "TenderSpringSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "Detached"
+          }
+        }
+      },
+      "TenderTravelSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "Detached"
+          }
+        }
+      },
+      "SpringRubberSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "Detached"
+          }
+        }
+      },
+      "RideHeightSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "8": {
+            "bah_cr": "4.8 cm"
+          }
+        }
+      },
+      "SlowBumpSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "2": {
+            "bah_cr": "3"
+          }
+        }
+      },
+      "FastBumpSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "3": {
+            "bah_cr": "4"
+          }
+        }
+      },
+      "SlowReboundSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "4": {
+            "bah_cr": "5"
+          }
+        }
+      },
+      "FastReboundSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "3": {
+            "bah_cr": "4"
+          }
+        }
+      },
+      "BrakeDiscSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "4.00 cm"
+          }
+        }
+      },
+      "BrakePadSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "1"
+          }
+        }
+      },
+      "CompoundSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "Medium"
+          }
+        }
+      }
+    },
+    "REARLEFT": {
+      "CamberSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "30": {
+            "bah_cr": "-1.0 deg"
+          }
+        }
+      },
+      "PressureSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "131 kPa"
+          }
+        }
+      },
+      "PackerSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "0.0 cm"
+          }
+        }
+      },
+      "SpringSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "13.33mm"
+          }
+        }
+      },
+      "TenderSpringSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "Detached"
+          }
+        }
+      },
+      "TenderTravelSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "Detached"
+          }
+        }
+      },
+      "SpringRubberSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "Detached"
+          }
+        }
+      },
+      "RideHeightSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "28": {
+            "bah_cr": "8.8 cm"
+          }
+        }
+      },
+      "SlowBumpSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "2": {
+            "bah_cr": "3"
+          }
+        }
+      },
+      "FastBumpSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "2": {
+            "bah_cr": "3"
+          }
+        }
+      },
+      "SlowReboundSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "4": {
+            "bah_cr": "5"
+          }
+        }
+      },
+      "FastReboundSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "2": {
+            "bah_cr": "3"
+          }
+        }
+      },
+      "BrakeDiscSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "4.00 cm"
+          }
+        }
+      },
+      "BrakePadSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "1"
+          }
+        }
+      },
+      "CompoundSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "Medium"
+          }
+        }
+      }
+    },
+    "REARRIGHT": {
+      "CamberSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "30": {
+            "bah_cr": "-1.0 deg"
+          }
+        }
+      },
+      "PressureSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "131 kPa"
+          }
+        }
+      },
+      "PackerSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "0.0 cm"
+          }
+        }
+      },
+      "SpringSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "13.33mm"
+          }
+        }
+      },
+      "TenderSpringSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "Detached"
+          }
+        }
+      },
+      "TenderTravelSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "Detached"
+          }
+        }
+      },
+      "SpringRubberSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "Detached"
+          }
+        }
+      },
+      "RideHeightSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "28": {
+            "bah_cr": "8.8 cm"
+          }
+        }
+      },
+      "SlowBumpSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "2": {
+            "bah_cr": "3"
+          }
+        }
+      },
+      "FastBumpSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "2": {
+            "bah_cr": "3"
+          }
+        }
+      },
+      "SlowReboundSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "4": {
+            "bah_cr": "5"
+          }
+        }
+      },
+      "FastReboundSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "2": {
+            "bah_cr": "3"
+          }
+        }
+      },
+      "BrakeDiscSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "4.00 cm"
+          }
+        }
+      },
+      "BrakePadSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "1"
+          }
+        }
+      },
+      "CompoundSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "bah_cr": "Medium"
+          }
+        }
+      }
+    },
+    "BASIC": {
+      "Downforce": {
+        "kind": "float",
+        "adjust": "unknown"
+      },
+      "Balance": {
+        "kind": "float",
+        "adjust": "unknown"
+      },
+      "Ride": {
+        "kind": "float",
+        "adjust": "unknown"
+      },
+      "Gearing": {
+        "kind": "float",
+        "adjust": "unknown"
+      },
+      "Custom": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "1": {
+            "bah_cr": ""
+          }
+        }
+      }
+    }
+  },
+  "notes": [
+    "Faixas completas dos parâmetros ainda não conhecidas: 'observed' lista só os índices vistos em setups reais.",
+    "'adjust' diz se o ajuste pode ser feito dentro do carro; 'unknown' até confirmar."
+  ]
+}

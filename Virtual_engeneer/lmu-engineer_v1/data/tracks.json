@@ -1,0 +1,153 @@
+{
+ "_nota": "'folder' é o nome oficial do circuito; o app procura primeiro uma pasta existente que combine com as palavras-chave e só usa 'folder' se não houver nenhuma.",
+ "tracks": [
+  {
+   "id": "lemans",
+   "name": "LeMans",
+   "label": "Le Mans",
+   "folder": "Circuit de la Sarthe",
+   "keywords": [
+    "sarthe",
+    "le mans",
+    "lemans"
+   ]
+  },
+  {
+   "id": "spa",
+   "name": "Spa",
+   "label": "Spa-Francorchamps",
+   "folder": "Circuit de Spa-Francorchamps",
+   "keywords": [
+    "spa",
+    "francorchamps"
+   ]
+  },
+  {
+   "id": "monza",
+   "name": "Monza",
+   "label": "Monza",
+   "folder": "Autodromo Nazionale Monza",
+   "keywords": [
+    "monza"
+   ]
+  },
+  {
+   "id": "imola",
+   "name": "Imola",
+   "label": "Imola",
+   "folder": "Autodromo Enzo e Dino Ferrari",
+   "keywords": [
+    "imola",
+    "enzo e dino",
+    "enzo dino"
+   ]
+  },
+  {
+   "id": "bahrain",
+   "name": "Bahrain",
+   "label": "Bahrain",
+   "folder": "Bahrain International Circuit",
+   "keywords": [
+    "bahrain",
+    "sakhir"
+   ]
+  },
+  {
+   "id": "cota",
+   "name": "COTA",
+   "label": "COTA (Austin)",
+   "folder": "Circuit of the Americas",
+   "keywords": [
+    "americas",
+    "cota",
+    "austin"
+   ]
+  },
+  {
+   "id": "fuji",
+   "name": "Fuji",
+   "label": "Fuji",
+   "folder": "Fuji Speedway",
+   "keywords": [
+    "fuji"
+   ]
+  },
+  {
+   "id": "interlagos",
+   "name": "Interlagos",
+   "label": "Interlagos",
+   "folder": "Autodromo Jose Carlos Pace",
+   "keywords": [
+    "interlagos",
+    "carlos pace"
+   ]
+  },
+  {
+   "id": "sebring",
+   "name": "Sebring",
+   "label": "Sebring",
+   "folder": "Sebring International Raceway",
+   "keywords": [
+    "sebring"
+   ]
+  },
+  {
+   "id": "portimao",
+   "name": "Portimao",
+   "label": "Portimão",
+   "folder": "Algarve International Circuit",
+   "keywords": [
+    "algarve",
+    "portimao"
+   ]
+  },
+  {
+   "id": "barcelona",
+   "name": "Barcelona",
+   "label": "Barcelona",
+   "folder": "Circuit de Barcelona-Catalunya",
+   "keywords": [
+    "barcelona",
+    "catalunya"
+   ]
+  },
+  {
+   "id": "paulricard",
+   "name": "PaulRicard",
+   "label": "Paul Ricard",
+   "folder": "Circuit Paul Ricard",
+   "keywords": [
+    "ricard"
+   ]
+  },
+  {
+   "id": "silverstone",
+   "name": "Silverstone",
+   "label": "Silverstone",
+   "folder": "Silverstone Circuit",
+   "keywords": [
+    "silverstone"
+   ]
+  },
+  {
+   "id": "lusail",
+   "name": "Lusail",
+   "label": "Lusail (Catar)",
+   "folder": "Lusail International Circuit",
+   "keywords": [
+    "lusail",
+    "qatar",
+    "catar"
+   ]
+  },
+  {
+   "id": "daytona",
+   "name": "Daytona",
+   "label": "Daytona",
+   "folder": "Daytona International Speedway",
+   "keywords": [
+    "daytona"
+   ]
+  }
+ ]
+}

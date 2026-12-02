@@ -1,0 +1,292 @@
+{
+ "_nota": "Lista de carros do LMU (fonte: traxion.gg). 'vehicle_class' é o texto do cabeçalho do .svm, só preenchido para carros vistos em setups reais.",
+ "cars": [
+  {
+   "id": "alpine_a424",
+   "name": "Alpine A424",
+   "category": "Hypercar",
+   "vehicle_class": null,
+   "file_name": "AlpineA424"
+  },
+  {
+   "id": "aston_martin_valkyrie_amr_lmh",
+   "name": "Aston Martin Valkyrie AMR LMH",
+   "category": "Hypercar",
+   "vehicle_class": null,
+   "file_name": "AstonMartinValkyrieAMRLMH"
+  },
+  {
+   "id": "bmw_m_hybrid_v8",
+   "name": "BMW M Hybrid V8",
+   "category": "Hypercar",
+   "vehicle_class": null,
+   "file_name": "BMWMHybridV8"
+  },
+  {
+   "id": "bmw_m_hybrid_v8_evo",
+   "name": "BMW M Hybrid V8 Evo",
+   "category": "Hypercar",
+   "vehicle_class": null,
+   "file_name": "BMWMHybridV8Evo"
+  },
+  {
+   "id": "cadillac_v_series_r",
+   "name": "Cadillac V-Series.R",
+   "category": "Hypercar",
+   "vehicle_class": "Cadillac_V_lmdh Hypercar WEC2025",
+   "file_name": "Cadillac_VSeriesR"
+  },
+  {
+   "id": "cadillac_v_series_r_evo",
+   "name": "Cadillac V-Series.R Evo",
+   "category": "Hypercar",
+   "vehicle_class": null,
+   "file_name": "Cadillac_VSeriesREvo"
+  },
+  {
+   "id": "ferrari_499p",
+   "name": "Ferrari 499P",
+   "category": "Hypercar",
+   "vehicle_class": "Ferrari_499P Hypercar WEC2025",
+   "file_name": "Ferrari_499P"
+  },
+  {
+   "id": "genesis_gmr_001_lmdh",
+   "name": "Genesis GMR-001 LMDh",
+   "category": "Hypercar",
+   "vehicle_class": null,
+   "file_name": "GenesisGMR001LMDh"
+  },
+  {
+   "id": "glickenhaus_scg_007",
+   "name": "Glickenhaus SCG 007",
+   "category": "Hypercar",
+   "vehicle_class": null,
+   "file_name": "GlickenhausSCG007"
+  },
+  {
+   "id": "isotta_fraschini_tipo_6_c",
+   "name": "Isotta Fraschini Tipo 6-C",
+   "category": "Hypercar",
+   "vehicle_class": null,
+   "file_name": "IsottaFraschiniTipo6C"
+  },
+  {
+   "id": "lamborghini_sc63",
+   "name": "Lamborghini SC63",
+   "category": "Hypercar",
+   "vehicle_class": null,
+   "file_name": "LamborghiniSC63"
+  },
+  {
+   "id": "peugeot_9x8_2023",
+   "name": "Peugeot 9X8 2023",
+   "category": "Hypercar",
+   "vehicle_class": null,
+   "file_name": "Peugeot9X82023"
+  },
+  {
+   "id": "peugeot_9x8_2024",
+   "name": "Peugeot 9X8 2024",
+   "category": "Hypercar",
+   "vehicle_class": null,
+   "file_name": "Peugeot9X82024"
+  },
+  {
+   "id": "porsche_963",
+   "name": "Porsche 963",
+   "category": "Hypercar",
+   "vehicle_class": null,
+   "file_name": "Porsche963"
+  },
+  {
+   "id": "toyota_gr010_hybrid",
+   "name": "Toyota GR010 Hybrid",
+   "category": "Hypercar",
+   "vehicle_class": null,
+   "file_name": "ToyotaGR010Hybrid"
+  },
+  {
+   "id": "toyota_tr010_hybrid",
+   "name": "Toyota TR010 Hybrid",
+   "category": "Hypercar",
+   "vehicle_class": null,
+   "file_name": "ToyotaTR010Hybrid"
+  },
+  {
+   "id": "vanwall_vandervell_680",
+   "name": "Vanwall Vandervell 680",
+   "category": "Hypercar",
+   "vehicle_class": null,
+   "file_name": "VanwallVandervell680"
+  },
+  {
+   "id": "oreca_07_wec",
+   "name": "Oreca 07 Gibson (WEC)",
+   "category": "LMP2",
+   "vehicle_class": "LMP2 Oreca_07 WEC2025",
+   "file_name": "Oreca07_WEC"
+  },
+  {
+   "id": "oreca_07_elms",
+   "name": "Oreca 07 Gibson (ELMS)",
+   "category": "LMP2",
+   "vehicle_class": "ELMS2025 LMP2_ELMS Oreca_07",
+   "file_name": "Oreca07_ELMS"
+  },
+  {
+   "id": "ligier_js_p325",
+   "name": "Ligier JS P325",
+   "category": "LMP3",
+   "vehicle_class": null,
+   "file_name": "LigierJSP325"
+  },
+  {
+   "id": "ginetta_g61_lt_p3_evo",
+   "name": "Ginetta G61-LT-P3 Evo",
+   "category": "LMP3",
+   "vehicle_class": null,
+   "file_name": "GinettaG61LTP3Evo"
+  },
+  {
+   "id": "duqueine_d09",
+   "name": "Duqueine D09",
+   "category": "LMP3",
+   "vehicle_class": null,
+   "file_name": "DuqueineD09"
+  },
+  {
+   "id": "adess_ad25",
+   "name": "Adess AD25",
+   "category": "LMP3",
+   "vehicle_class": null,
+   "file_name": "AdessAD25"
+  },
+  {
+   "id": "aston_martin_vantage_amr_lmgt3_evo",
+   "name": "Aston Martin Vantage AMR LMGT3 Evo",
+   "category": "LMGT3",
+   "vehicle_class": null,
+   "file_name": "AstonMartinVantageAMRLMGT3Evo"
+  },
+  {
+   "id": "bmw_m4_lmgt3",
+   "name": "BMW M4 LMGT3",
+   "category": "LMGT3",
+   "vehicle_class": null,
+   "file_name": "BMWM4LMGT3"
+  },
+  {
+   "id": "bmw_m4_lmgt3_evo",
+   "name": "BMW M4 LMGT3 Evo",
+   "category": "LMGT3",
+   "vehicle_class": null,
+   "file_name": "BMWM4LMGT3Evo"
+  },
+  {
+   "id": "chevrolet_corvette_z06_lmgt3_r",
+   "name": "Chevrolet Corvette Z06 LMGT3.R",
+   "category": "LMGT3",
+   "vehicle_class": null,
+   "file_name": "ChevroletCorvetteZ06LMGT3R"
+  },
+  {
+   "id": "ferrari_296_lmgt3_elms",
+   "name": "Ferrari 296 LMGT3 (ELMS)",
+   "category": "LMGT3",
+   "vehicle_class": "ELMS2026 Ferrari_296_LMGT3 GT3",
+   "file_name": "Ferrari296_ELMS"
+  },
+  {
+   "id": "ferrari_296_lmgt3_evo",
+   "name": "Ferrari 296 LMGT3 Evo",
+   "category": "LMGT3",
+   "vehicle_class": null,
+   "file_name": "Ferrari296LMGT3Evo"
+  },
+  {
+   "id": "ford_mustang_lmgt3",
+   "name": "Ford Mustang LMGT3",
+   "category": "LMGT3",
+   "vehicle_class": null,
+   "file_name": "FordMustangLMGT3"
+  },
+  {
+   "id": "ford_mustang_lmgt3_evo",
+   "name": "Ford Mustang LMGT3 Evo",
+   "category": "LMGT3",
+   "vehicle_class": null,
+   "file_name": "FordMustangLMGT3Evo"
+  },
+  {
+   "id": "lamborghini_huracan_lmgt3_evo_2",
+   "name": "Lamborghini Huracán LMGT3 Evo 2",
+   "category": "LMGT3",
+   "vehicle_class": null,
+   "file_name": "LamborghiniHuracanLMGT3Evo2"
+  },
+  {
+   "id": "lexus_rc_f_lmgt3",
+   "name": "Lexus RC F LMGT3",
+   "category": "LMGT3",
+   "vehicle_class": null,
+   "file_name": "LexusRCFLMGT3"
+  },
+  {
+   "id": "mercedes_amg_lmgt3",
+   "name": "Mercedes-AMG LMGT3",
+   "category": "LMGT3",
+   "vehicle_class": null,
+   "file_name": "MercedesAMGLMGT3"
+  },
+  {
+   "id": "mclaren_720s_lmgt3_evo",
+   "name": "McLaren 720S LMGT3 Evo",
+   "category": "LMGT3",
+   "vehicle_class": null,
+   "file_name": "McLaren720SLMGT3Evo"
+  },
+  {
+   "id": "porsche_911_lmgt3_r_992",
+   "name": "Porsche 911 LMGT3 R (992)",
+   "category": "LMGT3",
+   "vehicle_class": null,
+   "file_name": "Porsche911LMGT3R992"
+  },
+  {
+   "id": "porsche_911_lmgt3_r_992_2026",
+   "name": "Porsche 911 LMGT3 R (992) 2026",
+   "category": "LMGT3",
+   "vehicle_class": null,
+   "file_name": "Porsche911LMGT3R9922026"
+  },
+  {
+   "id": "aston_martin_vantage_gte",
+   "name": "Aston Martin Vantage GTE",
+   "category": "GTE",
+   "vehicle_class": null,
+   "file_name": "AstonMartinVantageGTE"
+  },
+  {
+   "id": "chevrolet_corvette_c8_r",
+   "name": "Chevrolet Corvette C8.R",
+   "category": "GTE",
+   "vehicle_class": null,
+   "file_name": "ChevroletCorvetteC8R"
+  },
+  {
+   "id": "ferrari_488_gte_evo",
+   "name": "Ferrari 488 GTE Evo",
+   "category": "GTE",
+   "vehicle_class": null,
+   "file_name": "Ferrari488GTEEvo"
+  },
+  {
+   "id": "porsche_911_rsr_19",
+   "name": "Porsche 911 RSR-19",
+   "category": "GTE",
+   "vehicle_class": null,
+   "file_name": "Porsche911RSR19"
+  }
+ ]
+}

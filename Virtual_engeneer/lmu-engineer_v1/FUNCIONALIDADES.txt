@@ -1,0 +1,105 @@
+ENGENHEIRO DE SETUP LMU: O QUE O APP FAZ
+========================================
+
+Um app para Windows que ajuda no Le Mans Ultimate (LMU) de duas formas:
+1) monta e corrige setups; 2) tem uma engenheira de corrida por voz, a Clair.
+Quase tudo funciona sem internet. A IA (Google Gemini) e opcional.
+
+
+1. GERAR SETUP
+--------------
+Aba "Gerar setup": escolha categoria, carro, pista e condicao (seco ou chuva).
+O app grava dois arquivos na pasta da pista: um setup de corrida e um de
+classificacao. Parte do setup de referencia do carro e aplica regras da pista
+e da condicao. Nunca apaga nem sobrescreve seus setups: se o nome ja existe,
+grava _v2, _v3...
+
+- "Gerar com IA": voce escreve o que quer (ex.: "mais estavel na frenagem") e
+  a IA propoe ate 5 refinamentos. O app so grava os que sao seguros.
+- "Testar IA": confere se a IA responde e mostra o motivo exato se nao.
+- Carros com setup de referencia hoje: Cadillac V-Series.R, Ferrari 499P (so
+  seco), Oreca 07 e Ferrari 296 GT3 (so seco). Para outros carros use "Ensinar
+  com um setup meu": o app aprende com seus proprios arquivos .svm.
+
+
+2. DIAGNOSTICO POR SINTOMA
+--------------------------
+Aba "Diagnostico": diga o que sente no carro (subesterco, sobresterco na
+entrada/meio/saida, travar roda, bater o fundo, instabilidade em alta
+velocidade). O app mostra sugestoes em ordem de prioridade, com o motivo, e
+"Aplicar" grava uma mudanca por vez. Com IA, voce pode escrever com suas
+palavras. Quando o app nao tem certeza do sentido de um ajuste, ele so mostra
+a instrucao para voce fazer no jogo.
+
+
+3. CLAIR, A ENGENHEIRA DE VOZ
+-----------------------------
+Segure o botao do volante, fale, solte. A resposta vem no fone, curta.
+Funciona sem internet para perguntas de calculo.
+
+Perguntas que ela responde:
+  - "Quantas voltas faltam?"  (em treino/classificacao: sem limite de voltas)
+  - "Quanto tempo falta?"
+  - "Combustivel", "quanto abastecer", "da pra chegar?", "consumo"
+  - "Energia" (hipercarros)
+  - "Minha posicao"
+  - "Carro da frente", "carro de tras", "diferenca"
+  - "Pneus", "freios", "desgaste dos pneus"
+  - "Clima", "vai chover?" (o jogo nao da previsao; ela mede a tendencia)
+  - "Meu ritmo"
+  - "Que sessao e essa?"
+  - "Alo", "me ouve" (teste de radio)
+
+Comandos:
+  - "Repete" / "nao ouvi": fala de novo a ultima resposta.
+  - "Marque" / "agora" / "marque esse ponto": marca a volta e o ponto da pista.
+  - "Qual o evento um", "quantos eventos": consulta as marcacoes.
+  - "Esta e a curva cinco": ensina o numero da curva (o jogo nao informa).
+  - "O que esta faltando?": diz quais dados o app nao esta lendo do jogo.
+  - "Nova corrida" e depois "confirmar": zera o contexto.
+
+Quando nao entende a frase, ela pede ajuda a IA (bipe mais agudo). Se a IA
+falhar, diz "IA sem resposta. Repita."; se nao entendeu, "Nao entendi. Repita."
+
+Sem segunda tela: o que ela ouviu e respondeu fica no arquivo voz.log.
+
+
+4. MARCACOES E DIARIO DA CORRIDA
+--------------------------------
+- Cada marcacao guarda volta e distancia na volta. Fica salva em
+  marcacoes.txt (Evento;Curva;Volta;Distancia_m;Pista).
+- A lista em memoria zera numa sessao nova, ao trocar pista ou carro, e ao
+  sair do jogo. O arquivo so e reescrito na proxima marcacao; ate la, "quantos
+  eventos" responde "Da sessao anterior...".
+- O diario guarda fatos da prova (paradas, melhor volta, chuva, amarelas,
+  posicao, troca de pneu) para a IA nao inventar. Retoma se o app fechar no
+  meio da prova.
+
+
+5. DADOS DO JOGO
+----------------
+O app le a memoria compartilhada do LMU duas vezes por segundo: sessao, tempo,
+voltas, combustivel, energia, posicao, diferenca de tempo, temperatura/pressao/
+desgaste dos pneus, temperatura dos freios, chuva, umidade, temperaturas e
+vento. O botao "Ver dados lidos" mostra o que foi lido e o que nao foi.
+
+
+6. ONDE FICAM OS ARQUIVOS
+-------------------------
+Pasta %APPDATA%\EngenheiroSetupLMU: config.json, voz.log, erro.log,
+corrida_atual.json, curvas.json, marcacoes.txt, dados_jogo.json, clair_
+aprendizado.json e o modelo de voz.
+
+
+7. LIMITES CONHECIDOS
+---------------------
+- Gerar e ajustar setup com IA ainda nao funciona no PC do dono; prioridade 1.
+- A leitura de alguns dados (desgaste do pneu, hora do dia) e aproximada.
+- O jogo nao informa previsao do tempo nem numero de curva.
+- Janela, instalador, microfone, volante e jogo so foram testados pelo dono.
+
+
+8. PARA QUEM FOR CONTRIBUIR (VIA CLAUDE)
+----------------------------------------
+Leia CLAUDE.md e a pasta docs/ (ARQUITETURA, CLAIR, IA, SETUPS, DADOS_DO_JOGO,
+ESTADO_E_PENDENCIAS). Rode: python -m pytest -q tests

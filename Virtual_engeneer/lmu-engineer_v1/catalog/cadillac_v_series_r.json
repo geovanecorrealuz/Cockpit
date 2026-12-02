@@ -1,0 +1,2058 @@
+{
+  "car_id": "cadillac_v_series_r",
+  "name": "Cadillac V-Series.R",
+  "file_name": "Cadillac_VSeriesR",
+  "game": "LMU",
+  "identity": {
+    "vehicle_class_setting": "Cadillac_V_lmdh Hypercar WEC2025",
+    "upgrade_setting": "(306,0,0,0)",
+    "veh_path_hint": "VEH=D:\\SteamLibrary\\steamapps\\common\\Le Mans Ultimate\\Installed\\Vehicles\\Cadillac_V-lmdh_2023\\1.39\\311_25_WHEEC9DC530.VEH"
+  },
+  "sources": {
+    "cota_er": {
+      "file": "cadillac_cota_er.svm",
+      "native": true,
+      "vehicle_class_setting": "Cadillac_V_lmdh Hypercar WEC2025"
+    },
+    "bah_wr": {
+      "file": "cadillac_bah_wr.svm",
+      "native": true,
+      "vehicle_class_setting": "Cadillac_V_lmdh Hypercar WEC2025"
+    },
+    "day_eq": {
+      "file": "cadillac_day_eq.svm",
+      "native": true,
+      "vehicle_class_setting": "Cadillac_V_lmdh Hypercar WEC2025"
+    }
+  },
+  "parameters": {
+    "GENERAL": {
+      "Notes": {
+        "kind": "text",
+        "adjust": "unknown"
+      },
+      "Symmetric": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "1": {
+            "cota_er": "",
+            "bah_wr": "",
+            "day_eq": ""
+          }
+        }
+      },
+      "CGHeightSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "Non-adjustable",
+            "bah_wr": "Non-adjustable",
+            "day_eq": "Non-adjustable"
+          }
+        }
+      },
+      "CGRightSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "Non-adjustable",
+            "bah_wr": "Non-adjustable",
+            "day_eq": "Non-adjustable"
+          }
+        }
+      },
+      "CGRearSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "Non-adjustable",
+            "bah_wr": "Non-adjustable",
+            "day_eq": "Non-adjustable"
+          }
+        }
+      },
+      "WedgeSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "N/A",
+            "bah_wr": "N/A",
+            "day_eq": "N/A"
+          }
+        }
+      },
+      "FuelSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "91": {
+            "cota_er": "0.96"
+          },
+          "85": {
+            "bah_wr": "0.90"
+          },
+          "11": {
+            "day_eq": "0.16"
+          }
+        }
+      },
+      "FuelCapacitySetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "96.0L (33.4 laps)",
+            "bah_wr": "90.0L (31.2 laps)",
+            "day_eq": "16.0l (5.1 laps)"
+          }
+        }
+      },
+      "VirtualEnergySetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "100": {
+            "cota_er": "100% (30.8 laps)",
+            "bah_wr": "100% (30.9 laps)",
+            "day_eq": "100% (29.9 laps)"
+          }
+        }
+      },
+      "NumPitstopsSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "",
+            "bah_wr": "0",
+            "day_eq": "0"
+          }
+        }
+      },
+      "Pitstop1Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "98": {
+            "cota_er": "N/A",
+            "bah_wr": "N/A",
+            "day_eq": "N/D"
+          }
+        }
+      },
+      "Pitstop2Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "98": {
+            "cota_er": "N/A",
+            "bah_wr": "N/A",
+            "day_eq": "N/D"
+          }
+        }
+      },
+      "Pitstop3Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "98": {
+            "cota_er": "N/A",
+            "bah_wr": "N/A",
+            "day_eq": "N/D"
+          }
+        }
+      }
+    },
+    "LEFTFENDER": {
+      "FenderFlareSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "N/A",
+            "bah_wr": "N/A",
+            "day_eq": "N/D"
+          }
+        }
+      }
+    },
+    "RIGHTFENDER": {
+      "FenderFlareSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "N/A",
+            "bah_wr": "N/A",
+            "day_eq": "N/D"
+          }
+        }
+      }
+    },
+    "FRONTWING": {
+      "FWSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "Standard",
+            "bah_wr": "Standard",
+            "day_eq": "Standard"
+          }
+        }
+      }
+    },
+    "REARWING": {
+      "RWSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "9": {
+            "cota_er": "P10",
+            "bah_wr": "P10"
+          },
+          "0": {
+            "day_eq": "P1"
+          }
+        }
+      }
+    },
+    "BODYAERO": {
+      "WaterRadiatorSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "1": {
+            "cota_er": "25%",
+            "bah_wr": "25%"
+          },
+          "4": {
+            "day_eq": "100%"
+          }
+        }
+      },
+      "OilRadiatorSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "1": {
+            "cota_er": "25%",
+            "bah_wr": "25%"
+          },
+          "4": {
+            "day_eq": "100%"
+          }
+        }
+      },
+      "BrakeDuctSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "2": {
+            "cota_er": "50%",
+            "day_eq": "20%"
+          },
+          "1": {
+            "bah_wr": "25%"
+          }
+        }
+      },
+      "BrakeDuctRearSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "Open"
+          },
+          "1": {
+            "bah_wr": "25%"
+          },
+          "3": {
+            "day_eq": "30%"
+          }
+        }
+      }
+    },
+    "SUSPENSION": {
+      "FrontWheelTrackSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "Non-adjustable",
+            "bah_wr": "Non-adjustable",
+            "day_eq": "Non-adjustable"
+          }
+        }
+      },
+      "RearWheelTrackSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "Non-adjustable",
+            "bah_wr": "Non-adjustable",
+            "day_eq": "Non-adjustable"
+          }
+        }
+      },
+      "FrontAntiSwaySetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "3": {
+            "cota_er": "P3",
+            "day_eq": "P3"
+          },
+          "1": {
+            "bah_wr": "P1"
+          }
+        }
+      },
+      "RearAntiSwaySetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "1": {
+            "cota_er": "P1",
+            "day_eq": "P1"
+          },
+          "0": {
+            "bah_wr": "Detached"
+          }
+        }
+      },
+      "FrontToeInSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "16": {
+            "cota_er": "-0.00 deg",
+            "day_eq": "-0.00 deg"
+          },
+          "15": {
+            "bah_wr": "-0.06 deg"
+          }
+        }
+      },
+      "FrontToeOffsetSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "N/A",
+            "bah_wr": "N/A",
+            "day_eq": "N/A"
+          }
+        }
+      },
+      "RearToeInSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "16": {
+            "cota_er": "-0.00 deg",
+            "day_eq": "-0.00 deg"
+          },
+          "19": {
+            "bah_wr": "0.18 deg"
+          }
+        }
+      },
+      "RearToeOffsetSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "N/A",
+            "bah_wr": "N/A",
+            "day_eq": "N/A"
+          }
+        }
+      },
+      "LeftCasterSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "Non-adjustable",
+            "bah_wr": "Non-adjustable",
+            "day_eq": "Non-adjustable"
+          }
+        }
+      },
+      "RightCasterSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "Non-adjustable",
+            "bah_wr": "Non-adjustable",
+            "day_eq": "Non-adjustable"
+          }
+        }
+      },
+      "LeftTrackBarSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "N/A",
+            "bah_wr": "N/A",
+            "day_eq": "N/A"
+          }
+        }
+      },
+      "RightTrackBarSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "N/A",
+            "bah_wr": "N/A",
+            "day_eq": "N/A"
+          }
+        }
+      },
+      "Front3rdPackerSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "8": {
+            "cota_er": "0.8 cm"
+          },
+          "4": {
+            "bah_wr": "0.4 cm"
+          },
+          "10": {
+            "day_eq": "1.0 cm"
+          }
+        }
+      },
+      "Front3rdSpringSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "1": {
+            "cota_er": "1"
+          },
+          "4": {
+            "bah_wr": "4"
+          },
+          "13": {
+            "day_eq": "13"
+          }
+        }
+      },
+      "Front3rdTenderSpringSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "Detached",
+            "bah_wr": "Detached",
+            "day_eq": "Separata"
+          }
+        }
+      },
+      "Front3rdTenderTravelSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "Detached",
+            "bah_wr": "Detached",
+            "day_eq": "Separata"
+          }
+        }
+      },
+      "Front3rdSlowBumpSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "1": {
+            "cota_er": "2"
+          },
+          "4": {
+            "bah_wr": "5"
+          },
+          "6": {
+            "day_eq": "7"
+          }
+        }
+      },
+      "Front3rdFastBumpSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "2": {
+            "cota_er": "3"
+          },
+          "1": {
+            "bah_wr": "2"
+          },
+          "6": {
+            "day_eq": "7"
+          }
+        }
+      },
+      "Front3rdSlowReboundSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "4": {
+            "cota_er": "5"
+          },
+          "2": {
+            "bah_wr": "3"
+          },
+          "1": {
+            "day_eq": "2"
+          }
+        }
+      },
+      "Front3rdFastReboundSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "2": {
+            "cota_er": "3"
+          },
+          "1": {
+            "bah_wr": "2",
+            "day_eq": "2"
+          }
+        }
+      },
+      "Rear3rdPackerSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "14": {
+            "cota_er": "1.4 cm"
+          },
+          "16": {
+            "bah_wr": "1.6 cm"
+          },
+          "17": {
+            "day_eq": "1.7 cm"
+          }
+        }
+      },
+      "Rear3rdSpringSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "14": {
+            "cota_er": "14"
+          },
+          "5": {
+            "bah_wr": "5"
+          },
+          "16": {
+            "day_eq": "16"
+          }
+        }
+      },
+      "Rear3rdTenderSpringSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "Detached",
+            "bah_wr": "Detached",
+            "day_eq": "Separata"
+          }
+        }
+      },
+      "Rear3rdTenderTravelSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "Detached",
+            "bah_wr": "Detached",
+            "day_eq": "Separata"
+          }
+        }
+      },
+      "Rear3rdSlowBumpSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "1": {
+            "cota_er": "2"
+          },
+          "3": {
+            "bah_wr": "4"
+          },
+          "6": {
+            "day_eq": "7"
+          }
+        }
+      },
+      "Rear3rdFastBumpSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "2": {
+            "cota_er": "3"
+          },
+          "1": {
+            "bah_wr": "2"
+          },
+          "6": {
+            "day_eq": "7"
+          }
+        }
+      },
+      "Rear3rdSlowReboundSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "1": {
+            "cota_er": "2",
+            "bah_wr": "2"
+          },
+          "2": {
+            "day_eq": "3"
+          }
+        }
+      },
+      "Rear3rdFastReboundSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "2": {
+            "cota_er": "3",
+            "day_eq": "3"
+          },
+          "1": {
+            "bah_wr": "2"
+          }
+        }
+      },
+      "ChassisAdj00Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "N/A",
+            "bah_wr": "N/A",
+            "day_eq": "N/A"
+          }
+        }
+      },
+      "ChassisAdj01Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "N/A",
+            "bah_wr": "N/A",
+            "day_eq": "N/A"
+          }
+        }
+      },
+      "ChassisAdj02Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "N/A",
+            "bah_wr": "N/A",
+            "day_eq": "N/A"
+          }
+        }
+      },
+      "ChassisAdj03Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "N/A",
+            "bah_wr": "N/A",
+            "day_eq": "N/A"
+          }
+        }
+      },
+      "ChassisAdj04Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "N/A",
+            "bah_wr": "N/A",
+            "day_eq": "N/A"
+          }
+        }
+      },
+      "ChassisAdj05Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "N/A",
+            "bah_wr": "N/A",
+            "day_eq": "N/A"
+          }
+        }
+      },
+      "ChassisAdj06Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "N/A",
+            "bah_wr": "N/A",
+            "day_eq": "N/A"
+          }
+        }
+      },
+      "ChassisAdj07Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "N/A",
+            "bah_wr": "N/A",
+            "day_eq": "N/A"
+          }
+        }
+      },
+      "ChassisAdj08Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "N/A",
+            "bah_wr": "N/A",
+            "day_eq": "N/A"
+          }
+        }
+      },
+      "ChassisAdj09Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "N/A",
+            "bah_wr": "N/A",
+            "day_eq": "N/A"
+          }
+        }
+      },
+      "ChassisAdj10Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "N/A",
+            "bah_wr": "N/A",
+            "day_eq": "N/A"
+          }
+        }
+      },
+      "ChassisAdj11Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "N/A",
+            "bah_wr": "N/A",
+            "day_eq": "N/A"
+          }
+        }
+      }
+    },
+    "CONTROLS": {
+      "SteerLockSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "392 (15) deg",
+            "bah_wr": "392 (15) deg",
+            "day_eq": "392 (15) deg"
+          }
+        }
+      },
+      "RearBrakeSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "17": {
+            "cota_er": "52.3:47.7"
+          },
+          "10": {
+            "bah_wr": "55.5:44.5"
+          },
+          "14": {
+            "day_eq": "53.7:46.3"
+          }
+        }
+      },
+      "BrakeMigrationSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "2.5% F",
+            "bah_wr": "2.5% F",
+            "day_eq": "2.5% F"
+          }
+        }
+      },
+      "BrakePressureSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "80": {
+            "cota_er": "120 kgf (100%)"
+          },
+          "75": {
+            "bah_wr": "115 kgf (96%)"
+          },
+          "74": {
+            "day_eq": "114 kgf (95%)"
+          }
+        }
+      },
+      "HandfrontbrakePressSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "0%",
+            "bah_wr": "0%",
+            "day_eq": "0%"
+          }
+        }
+      },
+      "HandbrakePressSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "N/A",
+            "bah_wr": "N/A",
+            "day_eq": "N/A"
+          }
+        }
+      },
+      "TCSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "Available",
+            "bah_wr": "Available",
+            "day_eq": "Disponibile"
+          }
+        }
+      },
+      "ABSSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "N/A",
+            "bah_wr": "N/A",
+            "day_eq": "N/D"
+          }
+        }
+      },
+      "TractionControlMapSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "7": {
+            "cota_er": "7",
+            "day_eq": "7"
+          },
+          "9": {
+            "bah_wr": "9"
+          }
+        }
+      },
+      "TCPowerCutMapSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "6": {
+            "cota_er": "6",
+            "bah_wr": "6"
+          },
+          "7": {
+            "day_eq": "7"
+          }
+        }
+      },
+      "TCSlipAngleMapSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "7": {
+            "cota_er": "7"
+          },
+          "9": {
+            "bah_wr": "9"
+          },
+          "8": {
+            "day_eq": "8"
+          }
+        }
+      },
+      "AntilockBrakeSystemMapSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "N/A",
+            "bah_wr": "N/A",
+            "day_eq": "N/A"
+          }
+        }
+      }
+    },
+    "ENGINE": {
+      "RevLimitSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "9,000",
+            "bah_wr": "9,000",
+            "day_eq": "9,000"
+          }
+        }
+      },
+      "EngineBoostSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "N/A",
+            "bah_wr": "N/A",
+            "day_eq": "N/A"
+          }
+        }
+      },
+      "RegenerationMapSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "10": {
+            "cota_er": "170kW",
+            "bah_wr": "170kW",
+            "day_eq": "170kW"
+          }
+        }
+      },
+      "ElectricMotorMapSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "4": {
+            "cota_er": "40kW",
+            "bah_wr": "40kW"
+          },
+          "5": {
+            "day_eq": "50kW"
+          }
+        }
+      },
+      "EngineMixtureSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "Full",
+            "bah_wr": "Full",
+            "day_eq": "Full"
+          }
+        }
+      },
+      "EngineBrakingMapSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "N/A",
+            "bah_wr": "N/A",
+            "day_eq": "N/A"
+          }
+        }
+      }
+    },
+    "DRIVELINE": {
+      "FinalDriveSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "3.21:1",
+            "bah_wr": "3.21:1",
+            "day_eq": "3.21:1"
+          }
+        }
+      },
+      "ReverseSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "2.85 (9.15)",
+            "bah_wr": "2.85 (9.15)",
+            "day_eq": "2.85 (9.15)"
+          }
+        }
+      },
+      "Gear1Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "2.85 (9.15)",
+            "bah_wr": "2.85 (9.15)",
+            "day_eq": "2.85 (9.15)"
+          }
+        }
+      },
+      "Gear2Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "2.29 (7.34)",
+            "bah_wr": "2.29 (7.34)",
+            "day_eq": "2.29 (7.34)"
+          }
+        }
+      },
+      "Gear3Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "1.94 (6.23)",
+            "bah_wr": "1.94 (6.23)"
+          },
+          "1": {
+            "day_eq": "1.88 (6.03)"
+          }
+        }
+      },
+      "Gear4Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "1.62 (5.22)",
+            "bah_wr": "1.62 (5.22)"
+          },
+          "1": {
+            "day_eq": "1.56 (5.00)"
+          }
+        }
+      },
+      "Gear5Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "1.39 (4.46)",
+            "bah_wr": "1.39 (4.46)"
+          },
+          "1": {
+            "day_eq": "1.35 (4.34)"
+          }
+        }
+      },
+      "Gear6Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "1.24 (3.98)",
+            "bah_wr": "1.24 (3.98)"
+          },
+          "1": {
+            "day_eq": "1.19 (3.83)"
+          }
+        }
+      },
+      "Gear7Setting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "1.13 (3.63)",
+            "bah_wr": "1.13 (3.63)"
+          },
+          "1": {
+            "day_eq": "1.05 (3.38)"
+          }
+        }
+      },
+      "RatioSetSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "Short",
+            "bah_wr": "Short"
+          },
+          "1": {
+            "day_eq": "Long"
+          }
+        }
+      },
+      "DiffPumpSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "N/A",
+            "bah_wr": "N/A",
+            "day_eq": "N/A"
+          }
+        }
+      },
+      "DiffPowerSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "5": {
+            "cota_er": "35%",
+            "bah_wr": "35%"
+          },
+          "6": {
+            "day_eq": "40%"
+          }
+        }
+      },
+      "DiffCoastSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "7": {
+            "cota_er": "45%"
+          },
+          "14": {
+            "bah_wr": "80%"
+          },
+          "15": {
+            "day_eq": "85%"
+          }
+        }
+      },
+      "DiffPreloadSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "15": {
+            "cota_er": "75 Nm"
+          },
+          "44": {
+            "bah_wr": "220 Nm"
+          },
+          "0": {
+            "day_eq": "0 Nm"
+          }
+        }
+      },
+      "FrontDiffPumpSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "0%",
+            "bah_wr": "0%",
+            "day_eq": "0%"
+          }
+        }
+      },
+      "FrontDiffPowerSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "0%",
+            "bah_wr": "0%",
+            "day_eq": "0%"
+          }
+        }
+      },
+      "FrontDiffCoastSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "0%",
+            "bah_wr": "0%",
+            "day_eq": "0%"
+          }
+        }
+      },
+      "FrontDiffPreloadSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "1",
+            "bah_wr": "1",
+            "day_eq": "1"
+          }
+        }
+      },
+      "RearSplitSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": " 0.0:100.0",
+            "bah_wr": " 0.0:100.0",
+            "day_eq": " 0.0:100.0"
+          }
+        }
+      },
+      "GearAutoUpShiftSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "Off",
+            "bah_wr": "Off",
+            "day_eq": "Disattivato"
+          }
+        }
+      },
+      "GearAutoDownShiftSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "Off",
+            "bah_wr": "Off",
+            "day_eq": "Disattivato"
+          }
+        }
+      }
+    },
+    "FRONTLEFT": {
+      "CamberSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "30": {
+            "cota_er": "-1.0 deg",
+            "bah_wr": "-1.0 deg",
+            "day_eq": "-1.0 deg"
+          }
+        }
+      },
+      "PressureSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "135 kPa",
+            "bah_wr": "131 kPa",
+            "day_eq": "131 kPa"
+          }
+        }
+      },
+      "PackerSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "0.0 cm",
+            "bah_wr": "0.0 cm"
+          },
+          "4": {
+            "day_eq": "0.4 cm"
+          }
+        }
+      },
+      "SpringSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "1"
+          },
+          "3": {
+            "bah_wr": "4"
+          },
+          "4": {
+            "day_eq": "5"
+          }
+        }
+      },
+      "TenderSpringSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "Detached",
+            "bah_wr": "Detached",
+            "day_eq": "Separata"
+          }
+        }
+      },
+      "TenderTravelSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "Detached",
+            "bah_wr": "Detached",
+            "day_eq": "Separata"
+          }
+        }
+      },
+      "SpringRubberSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "Detached",
+            "bah_wr": "Detached",
+            "day_eq": "Separata"
+          }
+        }
+      },
+      "RideHeightSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "8": {
+            "cota_er": "4.8 cm"
+          },
+          "4": {
+            "bah_wr": "4.4 cm"
+          },
+          "9": {
+            "day_eq": "4.9 cm"
+          }
+        }
+      },
+      "SlowBumpSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "4": {
+            "cota_er": "5"
+          },
+          "2": {
+            "bah_wr": "3"
+          },
+          "6": {
+            "day_eq": "7"
+          }
+        }
+      },
+      "FastBumpSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "8": {
+            "cota_er": "9"
+          },
+          "1": {
+            "bah_wr": "2"
+          },
+          "6": {
+            "day_eq": "7"
+          }
+        }
+      },
+      "SlowReboundSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "7": {
+            "cota_er": "8"
+          },
+          "4": {
+            "bah_wr": "5"
+          },
+          "1": {
+            "day_eq": "2"
+          }
+        }
+      },
+      "FastReboundSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "6": {
+            "cota_er": "7"
+          },
+          "1": {
+            "bah_wr": "2"
+          },
+          "2": {
+            "day_eq": "3"
+          }
+        }
+      },
+      "BrakeDiscSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "3.70 cm",
+            "bah_wr": "3.70 cm",
+            "day_eq": "3.80 cm"
+          }
+        }
+      },
+      "BrakePadSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "1",
+            "bah_wr": "1",
+            "day_eq": "1"
+          }
+        }
+      },
+      "CompoundSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "Medium",
+            "day_eq": "Morbida"
+          },
+          "2": {
+            "bah_wr": "Wet"
+          }
+        }
+      }
+    },
+    "FRONTRIGHT": {
+      "CamberSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "30": {
+            "cota_er": "-1.0 deg",
+            "bah_wr": "-1.0 deg",
+            "day_eq": "-1.0 deg"
+          }
+        }
+      },
+      "PressureSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "135 kPa",
+            "bah_wr": "131 kPa",
+            "day_eq": "131 kPa"
+          }
+        }
+      },
+      "PackerSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "0.0 cm",
+            "bah_wr": "0.0 cm"
+          },
+          "4": {
+            "day_eq": "0.4 cm"
+          }
+        }
+      },
+      "SpringSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "1"
+          },
+          "3": {
+            "bah_wr": "4"
+          },
+          "4": {
+            "day_eq": "5"
+          }
+        }
+      },
+      "TenderSpringSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "Detached",
+            "bah_wr": "Detached",
+            "day_eq": "Separata"
+          }
+        }
+      },
+      "TenderTravelSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "Detached",
+            "bah_wr": "Detached",
+            "day_eq": "Separata"
+          }
+        }
+      },
+      "SpringRubberSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "Detached",
+            "bah_wr": "Detached",
+            "day_eq": "Separata"
+          }
+        }
+      },
+      "RideHeightSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "8": {
+            "cota_er": "4.8 cm"
+          },
+          "4": {
+            "bah_wr": "4.4 cm"
+          },
+          "9": {
+            "day_eq": "4.9 cm"
+          }
+        }
+      },
+      "SlowBumpSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "4": {
+            "cota_er": "5"
+          },
+          "2": {
+            "bah_wr": "3"
+          },
+          "6": {
+            "day_eq": "7"
+          }
+        }
+      },
+      "FastBumpSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "8": {
+            "cota_er": "9"
+          },
+          "1": {
+            "bah_wr": "2"
+          },
+          "6": {
+            "day_eq": "7"
+          }
+        }
+      },
+      "SlowReboundSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "7": {
+            "cota_er": "8"
+          },
+          "4": {
+            "bah_wr": "5"
+          },
+          "1": {
+            "day_eq": "2"
+          }
+        }
+      },
+      "FastReboundSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "6": {
+            "cota_er": "7"
+          },
+          "1": {
+            "bah_wr": "2"
+          },
+          "2": {
+            "day_eq": "3"
+          }
+        }
+      },
+      "BrakeDiscSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "3.70 cm",
+            "bah_wr": "3.70 cm",
+            "day_eq": "3.80 cm"
+          }
+        }
+      },
+      "BrakePadSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "1",
+            "bah_wr": "1",
+            "day_eq": "1"
+          }
+        }
+      },
+      "CompoundSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "Medium",
+            "day_eq": "Morbida"
+          },
+          "2": {
+            "bah_wr": "Wet"
+          }
+        }
+      }
+    },
+    "REARLEFT": {
+      "CamberSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "20": {
+            "cota_er": "-1.0 deg",
+            "day_eq": "-1.0 deg"
+          },
+          "19": {
+            "bah_wr": "-1.1 deg"
+          }
+        }
+      },
+      "PressureSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "135 kPa",
+            "bah_wr": "131 kPa",
+            "day_eq": "131 kPa"
+          }
+        }
+      },
+      "PackerSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "0.0 cm",
+            "bah_wr": "0.0 cm"
+          },
+          "5": {
+            "day_eq": "0.5 cm"
+          }
+        }
+      },
+      "SpringSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "1"
+          },
+          "5": {
+            "bah_wr": "6"
+          },
+          "3": {
+            "day_eq": "4"
+          }
+        }
+      },
+      "TenderSpringSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "Detached",
+            "bah_wr": "Detached",
+            "day_eq": "Separata"
+          }
+        }
+      },
+      "TenderTravelSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "Detached",
+            "bah_wr": "Detached",
+            "day_eq": "Separata"
+          }
+        }
+      },
+      "SpringRubberSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "Detached",
+            "bah_wr": "Detached",
+            "day_eq": "Separata"
+          }
+        }
+      },
+      "RideHeightSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "9": {
+            "cota_er": "6.9 cm"
+          },
+          "3": {
+            "bah_wr": "6.3 cm"
+          },
+          "11": {
+            "day_eq": "7.1 cm"
+          }
+        }
+      },
+      "SlowBumpSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "2": {
+            "cota_er": "3"
+          },
+          "1": {
+            "bah_wr": "2"
+          },
+          "5": {
+            "day_eq": "6"
+          }
+        }
+      },
+      "FastBumpSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "2": {
+            "cota_er": "3"
+          },
+          "1": {
+            "bah_wr": "2"
+          },
+          "7": {
+            "day_eq": "8"
+          }
+        }
+      },
+      "SlowReboundSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "3": {
+            "cota_er": "4",
+            "bah_wr": "4"
+          },
+          "1": {
+            "day_eq": "2"
+          }
+        }
+      },
+      "FastReboundSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "2": {
+            "cota_er": "3"
+          },
+          "1": {
+            "bah_wr": "2",
+            "day_eq": "2"
+          }
+        }
+      },
+      "BrakeDiscSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "3.20 cm",
+            "bah_wr": "3.20 cm",
+            "day_eq": "3.20 cm"
+          }
+        }
+      },
+      "BrakePadSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "1",
+            "bah_wr": "1",
+            "day_eq": "1"
+          }
+        }
+      },
+      "CompoundSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "Medium",
+            "day_eq": "Morbida"
+          },
+          "2": {
+            "bah_wr": "Wet"
+          }
+        }
+      }
+    },
+    "REARRIGHT": {
+      "CamberSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "20": {
+            "cota_er": "-1.0 deg",
+            "day_eq": "-1.0 deg"
+          },
+          "19": {
+            "bah_wr": "-1.1 deg"
+          }
+        }
+      },
+      "PressureSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "135 kPa",
+            "bah_wr": "131 kPa",
+            "day_eq": "131 kPa"
+          }
+        }
+      },
+      "PackerSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "0.0 cm",
+            "bah_wr": "0.0 cm"
+          },
+          "5": {
+            "day_eq": "0.5 cm"
+          }
+        }
+      },
+      "SpringSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "1"
+          },
+          "5": {
+            "bah_wr": "6"
+          },
+          "3": {
+            "day_eq": "4"
+          }
+        }
+      },
+      "TenderSpringSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "Detached",
+            "bah_wr": "Detached",
+            "day_eq": "Separata"
+          }
+        }
+      },
+      "TenderTravelSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "Detached",
+            "bah_wr": "Detached",
+            "day_eq": "Separata"
+          }
+        }
+      },
+      "SpringRubberSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "Detached",
+            "bah_wr": "Detached",
+            "day_eq": "Separata"
+          }
+        }
+      },
+      "RideHeightSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "9": {
+            "cota_er": "6.9 cm"
+          },
+          "3": {
+            "bah_wr": "6.3 cm"
+          },
+          "11": {
+            "day_eq": "7.1 cm"
+          }
+        }
+      },
+      "SlowBumpSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "2": {
+            "cota_er": "3"
+          },
+          "1": {
+            "bah_wr": "2"
+          },
+          "5": {
+            "day_eq": "6"
+          }
+        }
+      },
+      "FastBumpSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "2": {
+            "cota_er": "3"
+          },
+          "1": {
+            "bah_wr": "2"
+          },
+          "7": {
+            "day_eq": "8"
+          }
+        }
+      },
+      "SlowReboundSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "3": {
+            "cota_er": "4",
+            "bah_wr": "4"
+          },
+          "1": {
+            "day_eq": "2"
+          }
+        }
+      },
+      "FastReboundSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "2": {
+            "cota_er": "3"
+          },
+          "1": {
+            "bah_wr": "2",
+            "day_eq": "2"
+          }
+        }
+      },
+      "BrakeDiscSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "3.20 cm",
+            "bah_wr": "3.20 cm",
+            "day_eq": "3.20 cm"
+          }
+        }
+      },
+      "BrakePadSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "1",
+            "bah_wr": "1",
+            "day_eq": "1"
+          }
+        }
+      },
+      "CompoundSetting": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "0": {
+            "cota_er": "Medium",
+            "day_eq": "Morbida"
+          },
+          "2": {
+            "bah_wr": "Wet"
+          }
+        }
+      }
+    },
+    "BASIC": {
+      "Downforce": {
+        "kind": "float",
+        "adjust": "unknown"
+      },
+      "Balance": {
+        "kind": "float",
+        "adjust": "unknown"
+      },
+      "Ride": {
+        "kind": "float",
+        "adjust": "unknown"
+      },
+      "Gearing": {
+        "kind": "float",
+        "adjust": "unknown"
+      },
+      "Custom": {
+        "kind": "index",
+        "adjust": "unknown",
+        "observed": {
+          "1": {
+            "cota_er": "",
+            "bah_wr": "",
+            "day_eq": ""
+          }
+        }
+      }
+    }
+  },
+  "notes": [
+    "Faixas completas dos parâmetros ainda não conhecidas: 'observed' lista só os índices vistos em setups reais.",
+    "'adjust' diz se o ajuste pode ser feito dentro do carro; 'unknown' até confirmar."
+  ]
+}

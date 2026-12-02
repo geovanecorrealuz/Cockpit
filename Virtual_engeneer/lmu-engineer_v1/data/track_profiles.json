@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "notes": [
+    "Perfis qualitativos. 'geral' = conhecimento geral do circuito e de engenharia de corrida, ainda NAO medido no LMU: confirme no jogo.",
+    "'guia' = apoiado em guia publicado (fonte em 'sources').",
+    "Nenhum perfil muda o setup sozinho; eles viram dicas no relatorio ate haver regras comprovadas."
+  ],
+  "profiles": {
+    "lemans": {
+      "downforce": "baixa", "summary": "Retas longas quebradas por chicanes; velocidade final manda.",
+      "demands": ["arrasto baixo", "estabilidade em alta", "frenagem forte na Mulsanne e Indianapolis", "pneu dianteiro esquenta nas Porsche Curves"],
+      "bumps": "crista sob a ponte Dunlop e zebras nas chicanes", "confidence": "guia",
+      "hints": [
+        {"text": "Asa traseira no pacote de baixa carga: a pista premia velocidade final.", "confidence": "geral"},
+        {"text": "Acompanhe a temperatura do pneu dianteiro nas Porsche Curves; câmber dianteiro em excesso aquece a borda interna.", "confidence": "guia"},
+        {"text": "Prefira um carro estável em alta a um carro ágil: são 24 horas e muita volta no escuro.", "confidence": "geral"}
+      ],
+      "sources": ["Overtake.gg - Le Mans Ultimate Track Guides (Le Mans)"]
+    },
+    "spa": {
+      "downforce": "media-baixa", "summary": "Compromisso entre retas longas e curvas rápidas com compressão (Eau Rouge/Raidillon).",
+      "demands": ["estabilidade em alta", "tempo variável", "compressões fortes"],
+      "bumps": "compressão forte na Eau Rouge", "confidence": "geral",
+      "hints": [
+        {"text": "Altura de rodagem não muito baixa: a compressão da Eau Rouge pode bater o fundo.", "confidence": "geral"},
+        {"text": "O tempo muda de um setor para o outro: deixe a versão de chuva pronta.", "confidence": "geral"}
+      ],
+      "sources": []
+    },
+    "monza": {
+      "downforce": "muito baixa", "summary": "Retas e chicanes com frenagens muito fortes; é a pista de menor carga do calendário.",
+      "demands": ["velocidade final", "frenagem de alta velocidade", "refrigeração de freio", "zebras agressivas"],
+      "bumps": "zebras altas nas chicanes", "confidence": "guia",
+      "hints": [
+        {"text": "Menor carga possível: o guia diz que, se o carro estiver nervoso, está certo.", "confidence": "guia"},
+        {"text": "Freios sofrem: considere mais entrada de ar de freio.", "confidence": "geral"},
+        {"text": "Amortecimento que absorva zebra nas chicanes sem saltitar.", "confidence": "geral"}
+      ],
+      "sources": ["Overtake.gg - Le Mans Ultimate Track Guides (Monza)"]
+    },
+    "imola": {
+      "downforce": "media-alta", "summary": "Curvas médias, chicanes lentas e muita zebra; pouca margem de erro.",
+      "demands": ["tração em curvas lentas", "zebra", "mudança de direção"],
+      "bumps": "zebras altas", "confidence": "geral",
+      "hints": [
+        {"text": "Boa rotação em curva lenta: diferencial e barra traseira pesam mais.", "confidence": "geral"}
+      ],
+      "sources": []
+    },
+    "bahrain": {
+      "downforce": "media", "summary": "Para-e-anda forte: frenagens pesadas e tração em saída de curva lenta; calor e areia.",
+      "demands": ["freio", "tração", "desgaste do pneu traseiro", "temperatura alta"],
+      "bumps": "poucas", "confidence": "geral",
+      "hints": [
+        {"text": "Tração em saída: cuide da temperatura e do desgaste do pneu traseiro.", "confidence": "geral"},
+        {"text": "Calor alto: mais ventilação de freio e radiador mais aberto.", "confidence": "geral"}
+      ],
+      "sources": []
+    },
+    "cota": {
+      "downforce": "media-alta", "summary": "Pista ondulada, com retas longas, curva 1 em subida e esses rápidos.",
+      "demands": ["ondulação", "mudança de direção rápida", "frenagem em subida na curva 1"],
+      "bumps": "ondulada, principalmente no começo da volta", "confidence": "geral",
+      "hints": [
+        {"text": "Amortecimento e altura que aguentem ondulação sem bater o fundo.", "confidence": "geral"}
+      ],
+      "sources": []
+    },
+    "fuji": {
+      "downforce": "media", "summary": "Reta longa e setor final lento e técnico.",
+      "demands": ["frenagem na curva 1", "tração no setor final"],
+      "bumps": "poucas", "confidence": "geral",
+      "hints": [
+        {"text": "Compromisso entre a reta longa e a tração do setor final.", "confidence": "geral"}
+      ],
+      "sources": []
+    },
+    "interlagos": {
+      "downforce": "media-alta", "summary": "Anti-horário, curto, com altimetria e tração em saída das curvas.",
+      "demands": ["pneus do lado esquerdo", "tração", "altimetria"],
+      "bumps": "ondulada em alguns trechos", "confidence": "geral",
+      "hints": [
+        {"text": "Sentido anti-horário: os pneus do lado esquerdo trabalham mais; confira as temperaturas.", "confidence": "geral"}
+      ],
+      "sources": []
+    },
+    "sebring": {
+      "downforce": "media", "summary": "Pista de concreto, muito ondulada e castigante para a suspensão.",
+      "demands": ["ondulação severa", "compliance de suspensão", "altura de rodagem"],
+      "bumps": "severas em toda a volta", "confidence": "geral",
+      "hints": [
+        {"text": "Suba a altura de rodagem e amoleça o conjunto: o fundo bate com facilidade.", "confidence": "geral"},
+        {"text": "Menos packer e amortecimento rápido mais mole ajudam a absorver as ondulações.", "confidence": "geral"}
+      ],
+      "sources": []
+    },
+    "portimao": {
+      "downforce": "media-alta", "summary": "Sobe-e-desce com cristas cegas e curvas rápidas.",
+      "demands": ["estabilidade em compressão", "confiança em curva cega"],
+      "bumps": "cristas e compressões", "confidence": "geral",
+      "hints": [
+        {"text": "Carro previsível e estável nas cristas vale mais que o ponto agressivo.", "confidence": "geral"}
+      ],
+      "sources": []
+    },
+    "barcelona": {
+      "downforce": "alta", "summary": "Muita curva rápida e reta longa; desgaste forte do pneu dianteiro.",
+      "demands": ["carga", "pneu dianteiro", "estabilidade em curva rápida"],
+      "bumps": "poucas", "confidence": "geral",
+      "hints": [
+        {"text": "Sentido horário: os pneus do lado esquerdo sofrem mais.", "confidence": "geral"}
+      ],
+      "sources": []
+    },
+    "paulricard": {
+      "downforce": "media", "summary": "Asfalto liso, muita área de escape e reta longa (Mistral).",
+      "demands": ["reta longa", "asfalto liso permite altura baixa"],
+      "bumps": "quase nenhuma", "confidence": "geral",
+      "hints": [
+        {"text": "Pista lisa: dá para rodar mais baixo e mais duro sem bater o fundo.", "confidence": "geral"}
+      ],
+      "sources": []
+    },
+    "silverstone": {
+      "downforce": "media-alta", "summary": "Curvas rápidas encadeadas (Maggotts/Becketts) e vento.",
+      "demands": ["mudança de direção em alta", "estabilidade com vento"],
+      "bumps": "moderadas", "confidence": "geral",
+      "hints": [
+        {"text": "Troca rápida de apoio nas sequências: o retorno do amortecedor influencia a resposta.", "confidence": "geral"}
+      ],
+      "sources": []
+    },
+    "lusail": {
+      "downforce": "media-alta", "summary": "Pista rápida e abrasiva, com muitas curvas de média e alta; prova noturna.",
+      "demands": ["desgaste de pneu", "curvas rápidas", "calor"],
+      "bumps": "poucas", "confidence": "geral",
+      "hints": [
+        {"text": "Pneu sofre: vigie as temperaturas nas curvas longas.", "confidence": "geral"}
+      ],
+      "sources": []
+    },
+    "daytona": {
+      "downforce": "baixa", "summary": "Circuito misto com o anel de alta velocidade e a inclinação; reta longa.",
+      "demands": ["velocidade final", "compressão no anel inclinado", "estabilidade em alta"],
+      "bumps": "ondulação no anel", "confidence": "geral",
+      "hints": [
+        {"text": "No anel inclinado a suspensão comprime: cuide da altura para não bater o fundo.", "confidence": "geral"}
+      ],
+      "sources": []
+    }
+  }
+}

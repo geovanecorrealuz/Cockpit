@@ -1,0 +1,4 @@
+# Voz da Clair (opcional): o app funciona sem estes pacotes
+vosk>=0.3.45
+sounddevice>=0.4.6
+pyttsx3>=2.90
